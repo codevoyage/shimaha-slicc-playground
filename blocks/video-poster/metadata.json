@@ -1,0 +1,27 @@
+{
+  "variantName": "video-poster",
+  "baseBlock": "embed",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "minimal",
+    "hasGrid": false,
+    "imagePattern": "noimg",
+    "structure": "video + icon",
+    "purpose": "Click-to-play video poster with play button and title"
+  },
+  "contentPattern": {
+    "structure": "one row: poster picture | video link (YouTube, Vimeo or .mp4) | title text (link text used when absent)"
+  },
+  "options": [],
+  "memberVariantIds": [
+    "v_a50e11dccb60"
+  ],
+  "usage": {
+    "pagesUsing": [
+      "https://agibank.com.br/agibank"
+    ],
+    "reuseCount": 1
+  },
+  "reuseGuidance": "Single featured video; the player loads only on click."
+}

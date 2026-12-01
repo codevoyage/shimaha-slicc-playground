@@ -1,0 +1,203 @@
+/* source slider runs edge to edge of the viewport */
+main .section > .carousel-products-wrapper {
+  max-width: none;
+  padding: 0;
+}
+
+.carousel-products {
+  --carousel-products-gap: 48px;
+  --carousel-products-card-width: 320px;
+
+  color: var(--text-color);
+}
+
+.carousel-products .carousel-products-viewport {
+  position: relative;
+}
+
+.carousel-products .carousel-products-track {
+  display: flex;
+  gap: var(--carousel-products-gap);
+  margin: 0;
+  padding: 0 max(24px, calc((100% - var(--carousel-products-card-width)) / 2));
+  list-style: none;
+  overflow: scroll clip;
+  scroll-behavior: smooth;
+  scroll-snap-type: x mandatory;
+  scroll-padding-inline: max(24px, calc((100% - var(--carousel-products-card-width)) / 2));
+  scrollbar-width: none;
+}
+
+.carousel-products .carousel-products-track::-webkit-scrollbar {
+  display: none;
+}
+
+.carousel-products .carousel-products-card {
+  display: flex;
+  flex: 0 0 var(--carousel-products-card-width);
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  box-sizing: border-box;
+  padding: 24px;
+  border-radius: 20px;
+  background-color: var(--color-primary-200);
+  box-shadow: 0 1px 3px 0 rgb(0 0 0 / 10%), 0 1px 2px -1px rgb(0 0 0 / 10%);
+  color: rgb(255 255 255);
+  text-align: center;
+  scroll-snap-align: start;
+}
+
+.carousel-products .carousel-products-card-media {
+  margin-bottom: 24px;
+  line-height: 0;
+}
+
+.carousel-products .carousel-products-card-media img {
+  width: auto;
+  max-width: 100%;
+  height: 64px;
+  object-fit: contain;
+}
+
+.carousel-products .carousel-products-card-body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+}
+
+.carousel-products .carousel-products-card-body > * {
+  margin: 0;
+}
+
+.carousel-products .carousel-products-card-body h3 {
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 32px;
+  color: rgb(255 255 255);
+}
+
+.carousel-products .carousel-products-card-body p {
+  font-size: var(--body-font-size-m);
+  line-height: 24px;
+  color: rgb(255 255 255);
+}
+
+.carousel-products .carousel-products-card-body > p:last-child:has(a) {
+  margin-top: auto;
+}
+
+/* arrows */
+.carousel-products .carousel-products-prev,
+.carousel-products .carousel-products-next {
+  position: absolute;
+  top: 50%;
+  z-index: 1;
+  width: 40px;
+  height: 40px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+}
+
+.carousel-products .carousel-products-prev {
+  left: 4px;
+}
+
+.carousel-products .carousel-products-next {
+  right: 4px;
+}
+
+.carousel-products .carousel-products-prev::after,
+.carousel-products .carousel-products-next::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 10px;
+  height: 10px;
+  border-top: 2px solid currentcolor;
+  border-right: 2px solid currentcolor;
+  transform: translate(-30%, -50%) rotate(-135deg);
+}
+
+.carousel-products .carousel-products-next::after {
+  transform: translate(-70%, -50%) rotate(45deg);
+}
+
+.carousel-products .carousel-products-prev:disabled,
+.carousel-products .carousel-products-next:disabled {
+  opacity: 0.3;
+  cursor: default;
+}
+
+/* dots */
+.carousel-products .carousel-products-dots {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin: 16px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.carousel-products .carousel-products-dots li {
+  line-height: 0;
+}
+
+.carousel-products .carousel-products-dot {
+  width: 10px;
+  height: 10px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 999px;
+  background-color: var(--color-primary-200);
+  opacity: 0.4;
+  cursor: pointer;
+  transition: width 0.2s, opacity 0.2s;
+}
+
+.carousel-products .carousel-products-dot[hidden] {
+  display: none;
+}
+
+.carousel-products .carousel-products-dot[aria-current='true'] {
+  width: 20px;
+  opacity: 1;
+}
+
+/* everything fits: no controls */
+.carousel-products.carousel-products-static .carousel-products-prev,
+.carousel-products.carousel-products-static .carousel-products-next,
+.carousel-products.carousel-products-static .carousel-products-dots {
+  display: none;
+}
+
+@media (width >= 600px) {
+  .carousel-products .carousel-products-card-body h3 {
+    font-size: 36px;
+    line-height: 40px;
+  }
+}
+
+@media (width >= 900px) {
+  .carousel-products {
+    --carousel-products-card-width: 400px;
+  }
+
+  .carousel-products .carousel-products-track {
+    padding: 0 24px;
+    scroll-padding-inline: 24px;
+  }
+
+  .carousel-products .carousel-products-card {
+    padding: 40px;
+  }
+}

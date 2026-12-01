@@ -1,0 +1,38 @@
+{
+  "variantName": "support-cta-blue",
+  "baseBlock": "support-cta",
+  "version": "1.0.0",
+  "created": "2026-06-18T20:10:00.000Z",
+  "sourceContext": {
+    "originUrl": "https://www.mayoclinic.org/executive-health",
+    "originPage": "Executive Health landing page",
+    "blockPosition": "bottom"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "accent",
+    "density": "spacious",
+    "purpose": "cta-banner",
+    "imagePattern": "noimg"
+  },
+  "contentPattern": {
+    "structure": "heading + paragraph + cta button on full-bleed blue gradient",
+    "buttonCount": 1,
+    "imageCount": 0
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "closing conversion CTA banners",
+      "full-bleed gradient call-to-action sections",
+      "blue-themed promotional banners"
+    ],
+    "notSuitableFor": [
+      "text features with images",
+      "card grids"
+    ]
+  },
+  "usage": {
+    "pagesUsing": ["/executive-health"],
+    "reuseCount": 1,
+    "lastUsed": "2026-06-18T20:10:00.000Z"
+  }
+}

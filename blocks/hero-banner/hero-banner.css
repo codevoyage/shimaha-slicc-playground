@@ -1,0 +1,247 @@
+/* source: full-bleed blue band; content column is 1400px with 16px / 40px gutters */
+main > .section > .hero-banner-wrapper {
+  max-width: none;
+  padding: 0;
+}
+
+.hero-banner {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  padding: 32px var(--section-inline-padding);
+  background-color: var(--color-primary-100);
+  color: var(--background-color);
+  overflow: hidden;
+}
+
+.hero-banner .hero-banner-content {
+  position: relative;
+  z-index: 1;
+}
+
+.hero-banner .hero-banner-content h1 {
+  margin: 0 0 16px;
+  color: var(--background-color);
+  font-size: 34px;
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.hero-banner .hero-banner-content p {
+  margin: 0;
+  color: var(--background-color);
+  font-size: 18px;
+  line-height: 1.1;
+}
+
+.hero-banner .hero-banner-content p.button-wrapper {
+  display: flex;
+  margin: 32px 0 16px;
+  line-height: 24px;
+}
+
+.hero-banner .hero-banner-content > :last-child {
+  margin-bottom: 0;
+}
+
+.hero-banner .hero-banner-content > p.button-wrapper:last-child {
+  margin-bottom: 16px;
+}
+
+.hero-banner .hero-banner-media {
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-end;
+  margin-top: 32px;
+  line-height: 0;
+}
+
+.hero-banner .hero-banner-media picture {
+  width: 100%;
+}
+
+.hero-banner .hero-banner-media img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/*
+ * background-photo (source: /sobre/premiacoes): full-bleed photo with a
+ * bottom-up black gradient, slanted bottom edge, title in a 1280px container.
+ */
+.hero-banner.background-photo {
+  flex-direction: row;
+  align-items: center;
+  height: 300px;
+  padding: 0;
+  background-color: transparent;
+  color: var(--text-color);
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 0 85%);
+}
+
+.hero-banner.background-photo .hero-banner-media {
+  position: absolute;
+  inset: 0;
+  margin-top: 0;
+}
+
+.hero-banner.background-photo .hero-banner-media::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: linear-gradient(to top, rgb(0 0 0), rgb(0 0 0 / 0%));
+}
+
+.hero-banner.background-photo .hero-banner-media picture {
+  display: block;
+  height: 100%;
+}
+
+.hero-banner.background-photo .hero-banner-media img {
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero-banner.background-photo .hero-banner-content {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 1280px;
+  margin-inline: auto;
+  padding: 0 16px;
+}
+
+.hero-banner.background-photo .hero-banner-content h1 {
+  max-width: 320px;
+  margin: 0;
+  color: var(--color-primary-200);
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+/*
+ * background-photo with contacts (source: /imprensa, section.contrast-gradient):
+ * viewport-tall photo, light text from the top-left of a 1100px column.
+ */
+.hero-banner.background-photo.hero-banner-tall {
+  align-items: flex-start;
+  height: calc(100vh - 84px);
+  clip-path: none;
+}
+
+.hero-banner.background-photo.hero-banner-tall .hero-banner-media::after {
+  background-image: linear-gradient(to bottom right, rgb(0 0 0 / 60%), rgb(0 0 0 / 0%));
+}
+
+.hero-banner.background-photo.hero-banner-tall .hero-banner-content {
+  max-width: 1100px;
+  padding: 80px clamp(1.25rem, -0.815rem + 10.33vw, 8rem) 0;
+}
+
+.hero-banner.background-photo.hero-banner-tall .hero-banner-content h1 {
+  max-width: none;
+  margin-bottom: 24px;
+  color: #fff;
+  font-size: clamp(2.625rem, 2.281rem + 1.72vw, 3.75rem);
+  line-height: 1.5;
+}
+
+.hero-banner.background-photo.hero-banner-tall .hero-banner-content :is(h2, h3) {
+  margin: 0;
+  color: #fff;
+  font-size: clamp(1.5rem, 1.385rem + 0.57vw, 1.875rem);
+  line-height: 1.5;
+}
+
+.hero-banner.background-photo.hero-banner-tall .hero-banner-content h3 {
+  font-weight: 600;
+  filter: drop-shadow(0 25px 25px rgb(0 0 0 / 15%));
+}
+
+.hero-banner.background-photo.hero-banner-tall .hero-banner-content p + :is(h2, h3) {
+  margin-top: 24px;
+}
+
+.hero-banner.background-photo.hero-banner-tall .hero-banner-content p {
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.hero-banner.background-photo.hero-banner-tall .hero-banner-content a:any-link {
+  color: #fff;
+}
+
+.hero-banner.background-photo.hero-banner-tall .hero-banner-content h3 a:any-link {
+  color: var(--color-primary-200);
+}
+
+@media (width >= 600px) {
+  .hero-banner.background-photo {
+    height: 400px;
+  }
+
+  .hero-banner.background-photo .hero-banner-media img {
+    object-position: top;
+  }
+
+  .hero-banner.background-photo .hero-banner-content {
+    padding-inline: 24px;
+  }
+
+  .hero-banner.background-photo .hero-banner-content h1 {
+    max-width: 448px;
+    font-size: 48px;
+    line-height: 1;
+  }
+}
+
+@media (width >= 900px) {
+  .hero-banner {
+    flex-direction: row;
+    padding-inline: max(var(--section-inline-padding), calc((100% - var(--content-max-width)) / 2 + var(--section-inline-padding)));
+  }
+
+  .hero-banner .hero-banner-content {
+    display: flex;
+    flex: 0 1 640px;
+    flex-direction: column;
+    justify-content: center;
+    min-width: 0;
+    padding: 48px 0;
+  }
+
+  .hero-banner .hero-banner-content h1 {
+    font-size: 44px;
+  }
+
+  .hero-banner .hero-banner-content p {
+    font-size: 20px;
+  }
+
+  .hero-banner .hero-banner-media {
+    flex: 0 1 660px;
+    min-width: 0;
+    margin-top: 0;
+  }
+
+  .hero-banner.background-photo {
+    height: 500px;
+    padding-inline: 0;
+  }
+
+  .hero-banner.background-photo .hero-banner-content {
+    display: block;
+    flex: 1 1 auto;
+    padding: 0 32px;
+  }
+
+  .hero-banner.background-photo .hero-banner-content h1 {
+    font-size: 60px;
+  }
+
+  .hero-banner.background-photo.hero-banner-tall .hero-banner-content {
+    padding-top: 150px;
+  }
+}

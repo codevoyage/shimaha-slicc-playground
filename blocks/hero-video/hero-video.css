@@ -1,0 +1,79 @@
+.hero-video-container .hero-video-wrapper {
+  max-width: unset;
+  padding: 0;
+}
+
+main .section:has(.hero-video-wrapper) {
+  margin: 0;
+}
+
+.hero-video {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 40px 24px;
+  min-height: 420px;
+  overflow: hidden;
+}
+
+.hero-video h1,
+.hero-video h2,
+.hero-video h3,
+.hero-video h4,
+.hero-video h5,
+.hero-video h6,
+.hero-video p {
+  max-width: 1200px;
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+  color: #fff;
+  position: relative;
+  z-index: 1;
+}
+
+.hero-video h1 {
+  font-size: 40px;
+  line-height: 1.1;
+  margin: 0 auto 12px;
+}
+
+.hero-video.no-image * {
+  color: var(--text-color);
+}
+
+/* Background media (video or poster image) */
+.hero-video .hero-video-media,
+.hero-video picture {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.hero-video .hero-video-media,
+.hero-video img {
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
+}
+
+/* Dark scrim so overlaid text stays readable */
+.hero-video::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background: linear-gradient(to top, rgb(0 0 0 / 60%) 0%, rgb(0 0 0 / 10%) 60%, rgb(0 0 0 / 0%) 100%);
+}
+
+@media (width >= 900px) {
+  .hero-video {
+    padding: 56px 32px;
+    min-height: 560px;
+  }
+
+  .hero-video h1 {
+    font-size: 56px;
+  }
+}

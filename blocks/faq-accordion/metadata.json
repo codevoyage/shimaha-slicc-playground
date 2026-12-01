@@ -1,0 +1,39 @@
+{
+  "variantName": "faq-accordion",
+  "baseBlock": "accordion",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "moderate",
+    "hasGrid": false,
+    "imagePattern": "noimg",
+    "structure": "button + list + text",
+    "purpose": "Expandable FAQ list"
+  },
+  "contentPattern": {
+    "structure": "one row per item: question | answer (rich text, or a single link to a /fragments/ page to load complex content)"
+  },
+  "options": [
+    {
+      "class": "divider-lines",
+      "label": "Divider Lines"
+    }
+  ],
+  "memberVariantIds": [
+    "v_9895cd152c9b",
+    "v_96422038e393"
+  ],
+  "usage": {
+    "pagesUsing": [
+      "https://agibank.com.br/beneficio-inss",
+      "https://agibank.com.br/cartoes",
+      "https://agibank.com.br/conta-corrente",
+      "https://agibank.com.br/emprestimo",
+      "https://agibank.com.br/emprestimo-pessoal",
+      "https://agibank.com.br/pix",
+      "https://agibank.com.br/scr"
+    ],
+    "reuseCount": 7
+  },
+  "reuseGuidance": "FAQ and legal Q&A lists. `divider-lines` adds a rule between items with a bare chevron."
+}

@@ -1,0 +1,10 @@
+{
+  "status": "success",
+  "url": "https://agibank.com.br/appdoagi",
+  "path": "appdoagi",
+  "timestamp": "2026-11-20T03:38:08.500Z",
+  "title": "Baixe o app do Agi - Vem pro Agi",
+  "template": "app-download",
+  "blocks": [],
+  "importScript": "71de7bd1d8c9"
+}

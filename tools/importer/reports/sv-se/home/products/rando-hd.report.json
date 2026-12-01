@@ -1,0 +1,16 @@
+{
+  "status": "success",
+  "url": "https://se.texacolubricants.com/sv_se/home/products/rando-hd.html",
+  "path": "sv-se/home/products/rando-hd",
+  "timestamp": "2026-11-11T19:05:42.253Z",
+  "title": "Rando HD | Texaco Lubricants (se)",
+  "template": "product-detail",
+  "blocks": [
+    "carousel-equipment-types",
+    "columns-subnav",
+    "cards-icon-links",
+    "cards-icon-links",
+    "accordion"
+  ],
+  "importScript": "74fc37b9a4b2"
+}

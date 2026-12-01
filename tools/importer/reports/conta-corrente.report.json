@@ -1,0 +1,20 @@
+{
+  "status": "success",
+  "url": "https://agibank.com.br/conta-corrente",
+  "path": "conta-corrente",
+  "timestamp": "2026-11-20T03:33:29.370Z",
+  "title": "Conta Corrente | Agibank",
+  "template": "product-landing",
+  "blocks": [
+    "hero-banner",
+    "columns-media",
+    "cards-product",
+    "cards-product",
+    "cards-product",
+    "cards-steps",
+    "faq-accordion",
+    "cta-banner",
+    "columns-promo"
+  ],
+  "importScript": "35f79571da7d"
+}

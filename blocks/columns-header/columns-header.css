@@ -1,0 +1,49 @@
+.columns-header > div {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: flex-start;
+}
+
+.columns-header img {
+  width: 100%;
+}
+
+.columns-header h2 {
+  font-size: 28px;
+  line-height: 1.2;
+  margin: 0;
+}
+
+.columns-header > div > .columns-header-img-col img {
+  display: block;
+}
+
+.columns-header a.button:any-link {
+  display: inline-block;
+  background: var(--link-color, #0b5cab);
+  color: #fff;
+  border: none;
+  border-radius: 24px;
+  padding: 12px 28px;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.columns-header a.button:any-link:hover {
+  background: #094a8c;
+}
+
+@media (width >= 900px) {
+  .columns-header > div {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+  }
+
+  .columns-header > div > div {
+    flex: 0 1 auto;
+  }
+}

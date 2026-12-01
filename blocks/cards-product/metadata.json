@@ -1,0 +1,49 @@
+{
+  "variantName": "cards-product",
+  "baseBlock": "cards",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "moderate",
+    "hasGrid": true,
+    "imagePattern": "noimg",
+    "structure": "heading + text + link",
+    "purpose": "Wrapping row of product cards with icon, title, text and CTA"
+  },
+  "contentPattern": {
+    "structure": "one row per card: icon/image cell (optional) | title + text + CTA link"
+  },
+  "options": [
+    {
+      "class": "light",
+      "label": "Light"
+    },
+    {
+      "class": "stats",
+      "label": "Stats"
+    }
+  ],
+  "memberVariantIds": [
+    "v_ccdb3bf90cea",
+    "v_a1d03c9dbd41",
+    "v_3fd25028fefa",
+    "v_4b34c7f35a7b"
+  ],
+  "usage": {
+    "pagesUsing": [
+      "https://agibank.com.br/",
+      "https://agibank.com.br/beneficio-inss",
+      "https://agibank.com.br/cartoes",
+      "https://agibank.com.br/conta-corrente",
+      "https://agibank.com.br/emprestimo",
+      "https://agibank.com.br/emprestimo-fgts",
+      "https://agibank.com.br/emprestimo-pessoal",
+      "https://agibank.com.br/pix",
+      "https://agibank.com.br/seguros",
+      "https://agibank.com.br/fale-conosco",
+      "https://agibank.com.br/agibank"
+    ],
+    "reuseCount": 13
+  },
+  "reuseGuidance": "Product or feature cards. Use `light` for icon-less topic tiles (whole tile is the link), `stats` for big figures with a caption."
+}

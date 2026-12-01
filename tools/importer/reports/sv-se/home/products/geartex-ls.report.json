@@ -1,0 +1,16 @@
+{
+  "status": "success",
+  "url": "https://se.texacolubricants.com/sv_se/home/products/geartex-ls.html",
+  "path": "sv-se/home/products/geartex-ls",
+  "timestamp": "2026-11-11T19:00:10.945Z",
+  "title": "Geartex LS | Texaco Lubricants (se)",
+  "template": "product-detail",
+  "blocks": [
+    "carousel-equipment-types",
+    "columns-subnav",
+    "cards-icon-links",
+    "cards-icon-links",
+    "accordion"
+  ],
+  "importScript": "74fc37b9a4b2"
+}

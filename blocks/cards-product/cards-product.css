@@ -1,0 +1,445 @@
+/*
+ * light option: white help-topic tiles (source "fale-conosco" topics) on a brand-blue
+ * section. Fixed 325px tiles wrap in a centred row inside a 1024px column (three per
+ * row on desktop, the last row centred). A single-link tile is one anchor (see JS);
+ * the link selectors carry main and .block to stay above the section's link colour.
+ */
+.cards-product.light {
+  max-width: 1024px;
+  margin-inline: auto;
+  color: var(--text-color);
+  text-align: center;
+}
+
+.cards-product.light > ul {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cards-product.light .cards-product-card,
+.cards-product.light .cards-product-card-linked > .cards-product-card-link {
+  display: block;
+  position: relative;
+  box-sizing: border-box;
+  padding: 32px;
+  border-radius: 24px;
+  background-color: #fff;
+  transition: background-color 150ms var(--ease-standard);
+}
+
+.cards-product.light .cards-product-card {
+  flex: 0 1 325px;
+  max-width: 100%;
+}
+
+/* a single-link tile: the anchor carries the tile surface */
+.cards-product.light .cards-product-card-linked {
+  padding: 0;
+  background-color: transparent;
+}
+
+main .cards-product.light.block .cards-product-card-linked > .cards-product-card-link:any-link {
+  color: var(--text-color);
+  text-decoration: none;
+}
+
+main .cards-product.light.block .cards-product-card-stretched a:any-link {
+  color: inherit;
+}
+
+main .cards-product.light.block .cards-product-card-linked > .cards-product-card-link:hover,
+main .cards-product.light.block .cards-product-card-stretched:hover {
+  background-color: #ebebeb;
+}
+
+/* several links in a tile: the first one stretches over the whole tile */
+.cards-product.light .cards-product-card-stretched .cards-product-card-link::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+}
+
+.cards-product.light .cards-product-card-media {
+  margin-bottom: 16px;
+  line-height: 0;
+}
+
+.cards-product.light .cards-product-card-media img {
+  width: auto;
+  max-width: 100%;
+  height: 64px;
+  object-fit: contain;
+}
+
+.cards-product.light .cards-product-card-body > * {
+  margin: 0;
+  color: var(--color-primary-100);
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.cards-product.light .cards-product-card-body h3 {
+  margin: 8px 0 20px;
+  color: var(--color-primary-100);
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 32px;
+}
+
+/*
+ * Default look: blue product cards (source "advantage" and "cards_produtos" cards).
+ * Each card is a clip-path slanted shape rounded by the SVG goo filter added in the JS.
+ * Cards with a CTA link (related products) use a 20px slant, taller cards with the
+ * content at the bottom and a white button; cards without a link use a 13px slant.
+ */
+.cards-product:not(.light, .stats) {
+  --cards-product-slant: 13px;
+  --cards-product-gutter: 12px;
+  --cards-product-min-height: 272px;
+  --cards-product-align: start;
+  --cards-product-title-size: var(--heading-font-size-l);
+  --cards-product-text-max-width: 356px;
+  --cards-product-inline-margin: 16px;
+}
+
+.cards-product:not(.light, .stats):has(.cards-product-card-body a[href]) {
+  --cards-product-slant: 20px;
+  --cards-product-gutter: 20px;
+  --cards-product-min-height: 532px;
+  --cards-product-align: end;
+  --cards-product-title-size: 22px;
+  --cards-product-text-max-width: 280px;
+  --cards-product-inline-margin: 0px;
+}
+
+.cards-product:not(.light, .stats) > ul {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cards-product:not(.light, .stats) .cards-product-card {
+  position: relative;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-content: start;
+  align-items: center;
+  column-gap: 16px;
+  box-sizing: border-box;
+  padding: 32px 28px 20px;
+  color: #fff;
+  filter: url("#cards-product-goo");
+}
+
+.cards-product:not(.light, .stats) .cards-product-card:last-child {
+  padding-bottom: 0;
+}
+
+.cards-product:not(.light, .stats) .cards-product-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background-color: var(--color-primary-100);
+  clip-path: polygon(0 0, 100% var(--cards-product-slant), 100% 100%, 0 calc(100% - var(--cards-product-slant)));
+}
+
+.cards-product:not(.light, .stats) .cards-product-card:first-child::before {
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 0 calc(100% - var(--cards-product-slant)));
+}
+
+.cards-product:not(.light, .stats) .cards-product-card:last-child::before {
+  clip-path: polygon(0 0, 100% var(--cards-product-slant), 100% 100%, 0 100%);
+}
+
+.cards-product:not(.light, .stats) .cards-product-card:only-child::before {
+  clip-path: none;
+}
+
+.cards-product:not(.light, .stats) .cards-product-card-media {
+  grid-column: 1;
+  line-height: 0;
+}
+
+.cards-product:not(.light, .stats) .cards-product-card-media p {
+  margin: 0;
+}
+
+.cards-product:not(.light, .stats) .cards-product-card-media .icon,
+.cards-product:not(.light, .stats) .cards-product-card-media img {
+  display: block;
+  width: 64px;
+  height: 64px;
+  object-fit: contain;
+}
+
+/* body children join the card grid: the title sits beside the icon on mobile */
+.cards-product:not(.light, .stats) .cards-product-card-body {
+  display: contents;
+}
+
+.cards-product:not(.light, .stats) .cards-product-card-body > * {
+  grid-column: 1 / -1;
+  margin: 0;
+}
+
+.cards-product:not(.light, .stats) .cards-product-card-media + .cards-product-card-body > :first-child {
+  grid-column: 2;
+}
+
+.cards-product:not(.light, .stats) .cards-product-card-body h3 {
+  justify-self: start;
+  color: #fff;
+  font-size: var(--cards-product-title-size);
+  font-weight: 700;
+  line-height: 28px;
+}
+
+.cards-product:not(.light, .stats) .cards-product-card-body p {
+  margin: 24px 0;
+  color: #fff;
+  font-size: var(--body-font-size-m);
+  line-height: 24px;
+}
+
+/* CTA: white 40px button, lime on hover */
+.cards-product:not(.light, .stats) .cards-product-card-body > p:last-child:has(> a:only-child) {
+  display: flex;
+  justify-content: center;
+  margin: 0 0 32px;
+}
+
+.cards-product:not(.light, .stats) .cards-product-card-body > p:last-child > a:any-link:only-child {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  height: 40px;
+  padding: 0 16px;
+  border-radius: 8px;
+  background-color: #fff;
+  color: var(--color-primary-100);
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 24px;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background-color 0.3s var(--ease-standard), color 0.3s var(--ease-standard);
+}
+
+.cards-product:not(.light, .stats) .cards-product-card-body > p:last-child > a:any-link:only-child:hover,
+.cards-product:not(.light, .stats) .cards-product-card-body > p:last-child > a:any-link:only-child:focus-visible {
+  background-color: var(--color-success-100);
+  color: var(--color-primary-200);
+}
+
+@media (width >= 900px) {
+  /* default look: one row of equal-height cards, icon above the title. The source row
+     spans the 1400px column minus its own 16px (advantage) or 0 (related) margin. */
+  .cards-product:not(.light, .stats) {
+    margin-inline: calc(var(--cards-product-inline-margin) - var(--section-inline-padding));
+  }
+
+  .cards-product:not(.light, .stats) > ul {
+    display: grid;
+    grid-auto-columns: minmax(0, 1fr);
+    grid-auto-flow: column;
+  }
+
+  .cards-product:not(.light, .stats) .cards-product-card {
+    min-height: var(--cards-product-min-height);
+    grid-template-columns: minmax(0, 1fr);
+    align-content: var(--cards-product-align);
+    padding: 40px calc(32px + var(--cards-product-gutter)) 0;
+  }
+
+  .cards-product:not(.light, .stats) .cards-product-card:first-child {
+    padding-left: 32px;
+  }
+
+  .cards-product:not(.light, .stats) .cards-product-card:last-child {
+    padding-right: 32px;
+  }
+
+  .cards-product:not(.light, .stats) .cards-product-card::before {
+    clip-path: polygon(var(--cards-product-slant) 0, 100% 0, calc(100% - var(--cards-product-slant)) 100%, 0 100%);
+  }
+
+  .cards-product:not(.light, .stats) .cards-product-card:first-child::before {
+    clip-path: polygon(0 0, 100% 0, calc(100% - var(--cards-product-slant)) 100%, 0 100%);
+  }
+
+  .cards-product:not(.light, .stats) .cards-product-card:last-child::before {
+    clip-path: polygon(var(--cards-product-slant) 0, 100% 0, 100% 100%, 0 100%);
+  }
+
+  .cards-product:not(.light, .stats) .cards-product-card:only-child::before {
+    clip-path: none;
+  }
+
+  .cards-product:not(.light, .stats) .cards-product-card-media + .cards-product-card-body > :first-child {
+    grid-column: 1;
+    margin-top: 24px;
+  }
+
+  .cards-product:not(.light, .stats) .cards-product-card-body p {
+    max-width: var(--cards-product-text-max-width);
+    margin-bottom: 40px;
+  }
+
+  .cards-product:not(.light, .stats) .cards-product-card-body > p:last-child:has(> a:only-child) {
+    justify-content: flex-start;
+    margin-bottom: 42px;
+  }
+}
+
+/*
+ * stats option: lime metric tiles (source "highlighted_metrics"), big navy figure over a
+ * caption. Tiles stack with a slanted bottom on mobile and sit in one row with slanted
+ * side edges on desktop; the slanted shape is a clip-path on ::before, its corners
+ * rounded by the SVG goo filter added in the JS. The source row is the 1400px column
+ * minus its own 20px margin. Tile selectors carry .block to stay above the default
+ * look's :not(.light, .stats) selectors in specificity (no-descending-specificity).
+ */
+.cards-product.stats {
+  margin-inline: calc(20px - var(--section-inline-padding));
+}
+
+.cards-product.stats > ul {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cards-product.stats.block .cards-product-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  min-height: 190px;
+  padding: 20px 0 40px;
+  color: var(--color-primary-200);
+  text-align: center;
+  filter: url("#cards-product-stats-goo");
+}
+
+.cards-product.stats.block .cards-product-card:first-child {
+  padding-top: 40px;
+}
+
+.cards-product.stats.block .cards-product-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background-color: var(--color-success-100);
+  clip-path: polygon(0 0, 100% 10px, 100% 100%, 0 calc(100% - 10px));
+}
+
+.cards-product.stats.block .cards-product-card:first-child::before {
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 0 calc(100% - 10px));
+}
+
+.cards-product.stats.block .cards-product-card:last-child::before {
+  clip-path: polygon(0 0, 100% 10px, 100% 100%, 0 100%);
+}
+
+.cards-product.stats.block .cards-product-card:only-child::before {
+  clip-path: none;
+}
+
+.cards-product.stats .cards-product-card-body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  width: 100%;
+  height: 100%;
+  padding: 0 16px;
+}
+
+.cards-product.stats .cards-product-card-body > * {
+  margin: 0;
+  color: inherit;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.cards-product.stats .cards-product-card-body > :first-child:not(:only-child) {
+  margin-bottom: 12px;
+  font-size: 48px;
+  line-height: 1;
+}
+
+@media (width >= 900px) {
+  .cards-product.stats > ul {
+    display: grid;
+    grid-auto-columns: minmax(0, 1fr);
+    grid-auto-flow: column;
+    gap: 24px;
+  }
+
+  .cards-product.stats.block .cards-product-card {
+    min-height: 227px;
+    padding: 0 20px;
+  }
+
+  .cards-product.stats.block .cards-product-card:first-child {
+    padding: 0 20px 0 0;
+  }
+
+  .cards-product.stats.block .cards-product-card:last-child {
+    padding: 0 0 0 20px;
+  }
+
+  .cards-product.stats.block .cards-product-card:only-child {
+    padding: 0;
+  }
+
+  .cards-product.stats.block .cards-product-card::before {
+    clip-path: polygon(0 0, 100% 0, calc(100% - 8px) 100%, 8px 100%);
+  }
+
+  .cards-product.stats.block .cards-product-card:first-child::before {
+    clip-path: polygon(0 0, calc(100% - 8px) 0, 100% 100%, 0 100%);
+  }
+
+  .cards-product.stats.block .cards-product-card:last-child::before {
+    clip-path: polygon(8px 0, 100% 0, 100% 100%, 0 100%);
+  }
+
+  .cards-product.stats.block .cards-product-card:only-child::before {
+    clip-path: none;
+  }
+
+  .cards-product.stats .cards-product-card-body > :first-child:not(:only-child) {
+    font-size: 56px;
+  }
+}
+
+@media (width >= 1200px) {
+  .cards-product.stats .cards-product-card-body > * {
+    font-size: 24px;
+    line-height: 32px;
+  }
+
+  .cards-product.stats .cards-product-card-body > :first-child:not(:only-child) {
+    font-size: 65px;
+    line-height: 1;
+  }
+}

@@ -1,0 +1,134 @@
+.columns-subnav-container .columns-subnav-wrapper {
+  max-width: unset;
+  padding: 0;
+}
+
+.columns-subnav {
+  border-bottom: 1px solid #e2e2e2;
+  background: #fff;
+}
+
+.columns-subnav > div {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 24px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 12px 24px;
+}
+
+.columns-subnav .columns-subnav-img-col {
+  flex: 0 0 auto;
+}
+
+.columns-subnav img {
+  width: auto;
+  max-height: 32px;
+}
+
+.columns-subnav .columns-subnav-item a:any-link {
+  text-decoration: none;
+  color: var(--text-color, #1a1a1a);
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.columns-subnav .columns-subnav-item a:any-link:hover {
+  color: var(--link-color, #0b5cab);
+}
+
+/* Trailing CTA button keeps its button styling and pushes to the right */
+.columns-subnav .columns-subnav-item:last-child {
+  margin-left: auto;
+}
+
+.columns-subnav a.button:any-link {
+  display: inline-block;
+  background: var(--link-color, #0b5cab);
+  color: #fff;
+  border-radius: 24px;
+  padding: 8px 20px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+@media (width >= 900px) {
+  .columns-subnav > div {
+    flex-wrap: nowrap;
+  }
+}
+
+/*
+ * Product anchor bar (Texaco product pages): first cell is a <strong>
+ * product name, then in-page anchor links. JS adds .columns-subnav-product
+ * only for that structure, so the default look above is unchanged.
+ */
+.columns-subnav.columns-subnav-product {
+  border-bottom: 0;
+  background: transparent;
+  color: var(--text-color);
+}
+
+.columns-subnav.columns-subnav-product > div {
+  flex-wrap: wrap;
+  gap: 8px 15px;
+  max-width: none;
+  margin: 0;
+  padding: 8px 0 16px;
+}
+
+.columns-subnav.columns-subnav-product .columns-subnav-item {
+  margin: 0;
+}
+
+.columns-subnav.columns-subnav-product .columns-subnav-item p {
+  margin: 0;
+}
+
+.columns-subnav.columns-subnav-product .columns-subnav-title {
+  flex: 0 0 100%;
+}
+
+.columns-subnav.columns-subnav-product .columns-subnav-title strong {
+  position: relative;
+  display: inline-block;
+  margin-left: -15px;
+  padding: 15px;
+  color: rgb(11 45 113);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 19.2px;
+}
+
+/* faint white rule under the product name */
+.columns-subnav.columns-subnav-product .columns-subnav-title strong::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -1px;
+  width: 100%;
+  height: 1px;
+  background: rgb(255 255 255);
+}
+
+.columns-subnav.columns-subnav-product .columns-subnav-item a:any-link,
+.columns-subnav.columns-subnav-product .columns-subnav-item a:any-link:hover {
+  color: var(--link-accent-color);
+  font-size: var(--body-font-size-s);
+  font-weight: 400;
+  line-height: 16.8px;
+  text-decoration: none;
+}
+
+@media (width >= 900px) {
+  .columns-subnav-container .columns-subnav-wrapper:has(> .columns-subnav-product) {
+    max-width: 1206px;
+    padding: 0 15px;
+  }
+
+  .columns-subnav.columns-subnav-product > div {
+    flex-wrap: wrap;
+    padding-left: 15px;
+  }
+}

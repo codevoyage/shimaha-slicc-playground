@@ -1,0 +1,35 @@
+{
+  "variantName": "columns-promo",
+  "baseBlock": "columns",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "dense",
+    "hasGrid": true,
+    "imagePattern": "noimg",
+    "structure": "heading + text + link + image",
+    "purpose": "Large promo: heading, text, buttons and app badges beside an illustration"
+  },
+  "contentPattern": {
+    "structure": "one row: text cell (heading, text, button links, paragraphs of badge/QR images) | image cell"
+  },
+  "options": [],
+  "memberVariantIds": [
+    "v_d18400233d39"
+  ],
+  "usage": {
+    "pagesUsing": [
+      "https://agibank.com.br/",
+      "https://agibank.com.br/beneficio-inss",
+      "https://agibank.com.br/cartoes",
+      "https://agibank.com.br/conta-corrente",
+      "https://agibank.com.br/emprestimo",
+      "https://agibank.com.br/emprestimo-fgts",
+      "https://agibank.com.br/emprestimo-pessoal",
+      "https://agibank.com.br/pix",
+      "https://agibank.com.br/seguros"
+    ],
+    "reuseCount": 9
+  },
+  "reuseGuidance": "App-download style promos with store badges."
+}

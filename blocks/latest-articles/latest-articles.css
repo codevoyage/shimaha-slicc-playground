@@ -1,0 +1,4 @@
+/* Placeholder until the dynamic list is built: takes no space */
+.latest-articles:empty {
+  display: none;
+}

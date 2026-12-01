@@ -1,0 +1,240 @@
+/* full-bleed: the source carousel spans the viewport (adjacent slides peek on desktop) */
+main > .section > .carousel-hero-wrapper {
+  max-width: none;
+  padding: 0;
+}
+
+.carousel-hero {
+  position: relative;
+  color: rgb(10 10 10);
+}
+
+.carousel-hero .carousel-hero-slides {
+  display: flex;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  overflow: scroll clip;
+  scroll-behavior: smooth;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+}
+
+.carousel-hero .carousel-hero-slides::-webkit-scrollbar {
+  display: none;
+}
+
+.carousel-hero .carousel-hero-slide {
+  position: relative;
+  flex: 0 0 100%;
+  box-sizing: border-box;
+  scroll-snap-align: center;
+}
+
+/* slide artwork sits in flow so the slide takes the image's aspect ratio */
+.carousel-hero .carousel-hero-slide-image,
+.carousel-hero .carousel-hero-slide-image-mobile {
+  line-height: 0;
+}
+
+.carousel-hero .carousel-hero-slide-image p,
+.carousel-hero .carousel-hero-slide-image-mobile p {
+  margin: 0;
+}
+
+.carousel-hero .carousel-hero-slide-image a,
+.carousel-hero .carousel-hero-slide-image-mobile a,
+.carousel-hero .carousel-hero-slide-image picture,
+.carousel-hero .carousel-hero-slide-image-mobile picture {
+  display: block;
+}
+
+.carousel-hero .carousel-hero-slide img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+/* mobile image (second picture cell) replaces the desktop one below 900px */
+.carousel-hero .carousel-hero-slide-has-mobile .carousel-hero-slide-image {
+  display: none;
+}
+
+/* text overlay */
+.carousel-hero .carousel-hero-slide-content {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  box-sizing: border-box;
+  padding: 28px 40px 0;
+  color: rgb(255 255 255);
+  text-align: center;
+}
+
+.carousel-hero .carousel-hero-slide-content > * {
+  margin: 0;
+}
+
+.carousel-hero .carousel-hero-slide-content p {
+  font-size: 20px;
+  line-height: 25px;
+}
+
+.carousel-hero .carousel-hero-slide-content h2 + p {
+  margin-top: 16px;
+}
+
+/* eyebrow */
+.carousel-hero .carousel-hero-slide-content > p:first-child {
+  color: rgb(255 214 0);
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 17.5px;
+}
+
+.carousel-hero .carousel-hero-slide-content h2 {
+  margin-top: 16px;
+  color: rgb(255 255 255);
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 50px;
+}
+
+.carousel-hero .carousel-hero-slide-content > p.button-wrapper {
+  margin-top: 40px;
+}
+
+/* source slide CTAs are 7px-rounded rectangles, not the global clipped shape */
+main .carousel-hero .carousel-hero-slide-content a.button:any-link {
+  border-radius: 7px;
+  clip-path: none;
+}
+
+/* control bar: prev, dots, next */
+.carousel-hero .carousel-hero-controls {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  box-sizing: border-box;
+  height: 32px;
+  padding: 0 16px;
+  border-radius: 9999px;
+  background-color: rgb(255 255 255 / 19%);
+  box-shadow: 0 4px 6px -1px rgb(0 0 0 / 10%), 0 2px 4px -2px rgb(0 0 0 / 10%);
+  backdrop-filter: blur(5px);
+  transform: translateX(-50%);
+}
+
+.carousel-hero .carousel-hero-dots {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.carousel-hero .carousel-hero-dots li {
+  line-height: 0;
+}
+
+.carousel-hero .carousel-hero-controls button {
+  display: block;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  cursor: pointer;
+}
+
+.carousel-hero .carousel-hero-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 9999px;
+  background-color: rgb(255 255 255);
+  opacity: 0.25;
+  transition: all 0.3s;
+}
+
+.carousel-hero .carousel-hero-dot[aria-current='true'] {
+  width: 20px;
+  opacity: 1;
+}
+
+.carousel-hero .carousel-hero-prev,
+.carousel-hero .carousel-hero-next {
+  width: 16px;
+  height: 16px;
+  background: transparent;
+  color: rgb(255 255 255);
+}
+
+/* source chevron glyph (512 viewBox), mirrored for "next" */
+.carousel-hero .carousel-hero-prev::before,
+.carousel-hero .carousel-hero-next::before {
+  content: '';
+  display: block;
+  width: 100%;
+  height: 100%;
+  background-color: currentcolor;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cpath d='M80 257.9c0-22.5 5.7-30.9 18.8-43.8L306 10.1c14.7-14.5 31.6-12.4 43 0l15.2 16.6c11 12.1 10.4 28.5 0 40.4L197.6 257.2l166 189.9c10.4 11.9 11.5 29 0 40.4L349 502.2c-11.8 11.8-28 14.4-43 0L98.8 301.8C85.4 288.9 80 280.2 80 257.9z'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+
+.carousel-hero .carousel-hero-next::before {
+  transform: scaleX(-1);
+}
+
+@media (width >= 900px) {
+  /* active slide is 90% wide and centred, neighbours peek 5% each side */
+  .carousel-hero .carousel-hero-slides {
+    padding-inline: 5%;
+  }
+
+  .carousel-hero .carousel-hero-slide {
+    padding: 16px;
+  }
+
+  .carousel-hero .carousel-hero-slide img {
+    border-radius: 52px;
+  }
+
+  .carousel-hero .carousel-hero-slide-has-mobile .carousel-hero-slide-image {
+    display: block;
+  }
+
+  .carousel-hero .carousel-hero-slide-has-mobile .carousel-hero-slide-image-mobile {
+    display: none;
+  }
+
+  .carousel-hero .carousel-hero-slide-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 0 96px;
+    text-align: left;
+  }
+
+  .carousel-hero .carousel-hero-slide-content p {
+    font-size: 22px;
+    line-height: 27.5px;
+  }
+
+  .carousel-hero .carousel-hero-slide-content > p:first-child {
+    font-size: 20px;
+    line-height: 28px;
+  }
+
+  .carousel-hero .carousel-hero-slide-content h2 {
+    font-size: 50px;
+    line-height: 62.5px;
+  }
+
+  .carousel-hero .carousel-hero-controls {
+    bottom: 48px;
+  }
+}

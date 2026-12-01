@@ -1,0 +1,237 @@
+/*
+ * Lead form: intro + form column beside a photo.
+ * Values from the source computed styles (agibank.com.br/emprestimo-pessoal):
+ * the source block owns its 24px / 160px side padding, so the block spans the
+ * section gutter and re-applies it; the column is max 448px, the photo 400px.
+ */
+.lead-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  margin-inline: calc(-1 * var(--section-inline-padding));
+  padding-inline: 24px;
+  color: var(--text-color);
+}
+
+.lead-form .lead-form-main {
+  width: 100%;
+  max-width: 448px;
+}
+
+/* intro: 14px / 110% (16px from desktop), brand blue */
+.lead-form .lead-form-intro {
+  margin-bottom: 16px;
+  color: var(--color-primary-100);
+  font-size: var(--body-font-size-s);
+  line-height: 1.1;
+}
+
+.lead-form .lead-form-intro p,
+.lead-form .lead-form-footer p {
+  margin: 0;
+}
+
+/* the source paragraph ends with a blank line (<br><br>) */
+.lead-form .lead-form-intro p:last-of-type {
+  padding-bottom: 1.1em;
+}
+
+.lead-form .lead-form-intro h3 {
+  margin: 0;
+  color: var(--color-primary-100);
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 32px;
+}
+
+.lead-form .lead-form-form {
+  margin: 0;
+}
+
+/* fields: 24px gap + the source's 8px error slot under each control */
+.lead-form .lead-form-fields {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 32px 24px;
+}
+
+.lead-form .lead-form-field {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  color: var(--color-primary-100);
+}
+
+.lead-form .lead-form-field label {
+  font-size: var(--body-font-size-m);
+  font-weight: 500;
+  line-height: 24px;
+}
+
+.lead-form .lead-form-field input,
+.lead-form .lead-form-field textarea {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 40px;
+  margin: 0;
+  padding: 8px 12px;
+  border: 0;
+  border-radius: 8px;
+  outline: 1px solid var(--color-primary-100);
+  outline-offset: 0;
+  background-color: transparent;
+  color: var(--color-primary-100);
+  font: inherit;
+  font-weight: 400;
+  line-height: 24px;
+  appearance: none;
+  transition: box-shadow 0.2s var(--ease-standard);
+}
+
+.lead-form .lead-form-field input::placeholder,
+.lead-form .lead-form-field textarea::placeholder {
+  color: rgb(156 163 175);
+  opacity: 1;
+}
+
+/* e-mail: leading envelope icon (24px, 4px gap) as on the source */
+.lead-form .lead-form-field-email input {
+  padding-left: 40px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512' fill='%230064f5'%3E%3Cpath d='M51.2 154C51.2 126 73.6 102 102 102L410 102C438 102 461 126 461 154V358C461 387 438 410 410 410H102C73.6 410 51.2 387 51.2 358L51.2 154zM76.8 154V186L233 301C246 310 265 310 278 301L435 186V154C435 140 423 128 410 128L102 128C88 128 76 140 76 154H76.8zM76.8 218L76.8 358C76.8 373 88 384 102 384L410 384C423 384 435 373 435 358V218L294 322C271 338 240 338 218 322L76.8 218z'/%3E%3C/svg%3E") no-repeat 12px center / 24px 24px;
+}
+
+.lead-form .lead-form-field textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.lead-form .lead-form-error {
+  margin: 8px 0 -8px;
+  font-size: var(--body-font-size-s);
+  line-height: 20px;
+}
+
+.lead-form .lead-form-field-invalid input,
+.lead-form .lead-form-field-invalid textarea {
+  outline-width: 2px;
+}
+
+.lead-form .lead-form-field input:focus,
+.lead-form .lead-form-field textarea:focus {
+  box-shadow: 0 0 0 2px var(--color-primary-100);
+}
+
+/* legal text: 12px / 16px brand blue, underlined link */
+.lead-form .lead-form-footer {
+  margin-top: 24px;
+  color: var(--color-primary-100);
+  font-size: var(--body-font-size-xs);
+  line-height: 16px;
+}
+
+.lead-form .lead-form-footer a:any-link {
+  color: var(--color-primary-100);
+  font-size: var(--body-font-size-xs);
+  text-decoration: underline;
+}
+
+.lead-form .lead-form-footer a:hover {
+  color: var(--color-primary-200);
+  text-decoration: none;
+}
+
+.lead-form .lead-form-actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 24px;
+}
+
+/* submit: shaped button, 40px tall, 40px side padding */
+main .lead-form button.lead-form-submit {
+  min-height: 36px;
+  max-height: 40px;
+  padding: 16px 40px;
+  background-color: var(--color-primary-100);
+  color: var(--background-color);
+  font-size: var(--body-font-size-m);
+  font-weight: 500;
+  line-height: 24px;
+}
+
+main .lead-form button.lead-form-submit:hover {
+  background-color: var(--color-primary-200);
+}
+
+/* the source greys the button out until every required field is valid */
+main .lead-form .lead-form-form:invalid button.lead-form-submit {
+  background-color: var(--color-support-100);
+  color: var(--background-color);
+}
+
+.lead-form .lead-form-status {
+  margin: 16px 0 0;
+  color: var(--color-primary-100);
+  text-align: center;
+}
+
+.lead-form .lead-form-status:empty {
+  display: none;
+}
+
+.lead-form .lead-form-media {
+  display: flex;
+  justify-content: center;
+  line-height: 0;
+}
+
+.lead-form .lead-form-media img {
+  width: 400px;
+  max-width: 100%;
+  height: auto;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+@media (width >= 600px) {
+  .lead-form .lead-form-fields {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .lead-form .lead-form-field {
+    grid-column: 1 / -1;
+  }
+
+  .lead-form .lead-form-field.lead-form-field-half {
+    grid-column: auto;
+  }
+}
+
+@media (width >= 900px) {
+  .lead-form {
+    flex-direction: row;
+    padding-inline: 40px;
+  }
+
+  .lead-form .lead-form-intro {
+    margin-bottom: 42px;
+    font-size: var(--body-font-size-m);
+  }
+
+  .lead-form .lead-form-intro h3 {
+    font-size: 36px;
+    line-height: 40px;
+  }
+
+  .lead-form .lead-form-media {
+    flex: 0 1 400px;
+  }
+}
+
+@media (width >= 1200px) {
+  .lead-form {
+    padding-inline: 160px;
+  }
+}

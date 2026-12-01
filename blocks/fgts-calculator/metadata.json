@@ -1,0 +1,27 @@
+{
+  "variantName": "fgts-calculator",
+  "baseBlock": "custom",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "minimal",
+    "hasGrid": true,
+    "imagePattern": "noimg",
+    "structure": "field + link",
+    "purpose": "FGTS saque-aniversário advance calculator with month select, balance input and result box"
+  },
+  "contentPattern": {
+    "structure": "key/value rows: mes | month label; saldo | balance label (+ hint paragraph); resultado | result caption; botao | CTA link; optional taxa (monthly %, default 1.24), anos (years, default 1), minimo (default 200)"
+  },
+  "options": [],
+  "memberVariantIds": [
+    "v_c504edb86e6f"
+  ],
+  "usage": {
+    "pagesUsing": [
+      "https://agibank.com.br/emprestimo-fgts"
+    ],
+    "reuseCount": 1
+  },
+  "reuseGuidance": "Only for the FGTS advance simulator; estimate is client-side, the CTA is the authored link."
+}

@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://agibank.com.br/politicas-de-privacidade",
+  "path": "politicas-de-privacidade",
+  "timestamp": "2026-11-20T03:32:55.019Z",
+  "title": "Política de Privacidade de dados",
+  "template": "legal-document",
+  "blocks": [
+    "table-bordered",
+    "table-bordered"
+  ],
+  "importScript": "d78377bb2a6e"
+}

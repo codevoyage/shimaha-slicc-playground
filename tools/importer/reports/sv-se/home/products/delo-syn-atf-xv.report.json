@@ -1,0 +1,16 @@
+{
+  "status": "success",
+  "url": "https://se.texacolubricants.com/sv_se/home/products/delo-syn-atf-xv.html",
+  "path": "sv-se/home/products/delo-syn-atf-xv",
+  "timestamp": "2026-11-11T19:11:40.376Z",
+  "title": "Delo Syn ATF XV | Texaco Lubricants (se)",
+  "template": "product-detail",
+  "blocks": [
+    "carousel-equipment-types",
+    "columns-subnav",
+    "cards-icon-links",
+    "cards-icon-links",
+    "accordion"
+  ],
+  "importScript": "74fc37b9a4b2"
+}

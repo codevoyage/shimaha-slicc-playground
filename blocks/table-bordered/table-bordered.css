@@ -1,0 +1,40 @@
+/* bordered data table: 2px dark grid, centred cells; scrolls sideways if too wide */
+.table-bordered {
+  margin-top: 16px;
+  color: rgb(10 10 10);
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.table-bordered .table-bordered-scroll {
+  overflow-x: auto;
+}
+
+.table-bordered table {
+  width: 100%;
+  margin: 20px 0;
+  border: 2px solid currentcolor;
+  border-collapse: collapse;
+  font-size: inherit;
+  line-height: inherit;
+}
+
+.table-bordered th,
+.table-bordered td {
+  padding: 24px 16px;
+  border: 2px solid currentcolor;
+  font-size: inherit;
+  line-height: inherit;
+  text-align: center;
+  vertical-align: middle;
+}
+
+.table-bordered th,
+.table-bordered th strong {
+  font-weight: 900;
+}
+
+.table-bordered th > *,
+.table-bordered td > * {
+  margin: 0;
+}

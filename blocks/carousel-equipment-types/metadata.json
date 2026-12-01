@@ -1,0 +1,45 @@
+{
+  "variantName": "carousel-equipment-types",
+  "baseBlock": "carousel",
+  "canonicalModel": "standalone",
+  "version": "1.0.0",
+  "created": "2026-11-11T15:45:00.000Z",
+  "sourceContext": {
+    "originUrl": "https://se.texacolubricants.com/sv_se/home/products/antifreeze_coolant-concentrate.html",
+    "discoveredDuring": "site-scope-analysis"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "moderate",
+    "hasGrid": true,
+    "imagePattern": "icon",
+    "structure": "button + image",
+    "purpose": "arrow-driven slider of application and equipment icons"
+  },
+  "contentPattern": {
+    "structure": "one row per slide: [icon image] [caption, optionally linked to an equipment-type listing]",
+    "rows": "1..n",
+    "columns": 2,
+    "visibleSlides": "2 on mobile, 3 from 600px; prev/next arrows move one slide"
+  },
+  "options": [],
+  "memberVariantIds": [
+    "v_c15ca2bd0945"
+  ],
+  "usage": {
+    "pagesUsing": [
+      "https://se.texacolubricants.com/sv_se/home/products/*"
+    ],
+    "reuseCount": 83
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "rows of application / equipment-type icons with captions",
+      "small icon sliders with arrow navigation"
+    ],
+    "notSuitableFor": [
+      "full-width hero or promo slideshows",
+      "product image galleries"
+    ]
+  }
+}

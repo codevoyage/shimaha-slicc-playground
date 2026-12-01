@@ -1,0 +1,54 @@
+{
+  "variantName": "accordion",
+  "baseBlock": "accordion",
+  "canonicalModel": "standalone",
+  "version": "1.0.0",
+  "created": "2026-11-11T15:45:00.000Z",
+  "sourceContext": {
+    "originUrl": "https://se.texacolubricants.com/sv_se/home/learning/about-our-brands/havoline/havoline-faqs.html",
+    "discoveredDuring": "site-scope-analysis"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "minimal",
+    "hasGrid": true,
+    "imagePattern": "noimg",
+    "structure": "heading + link",
+    "purpose": "expandable panels and FAQ questions"
+  },
+  "contentPattern": {
+    "structure": "one row per panel: [label (heading or text)] [body (rich text, or a single link to a /fragments/ page for complex content)]",
+    "rows": "1..n",
+    "columns": 2,
+    "fragmentSupport": "a body cell holding only a link to a /fragments/ page is replaced by that fragment when the panel first opens"
+  },
+  "options": [
+    {
+      "class": "show-more-bar",
+      "label": "Show More Bar"
+    }
+  ],
+  "memberVariantIds": [
+    "v_d6d171c2332b",
+    "v_9fa939d4fb67"
+  ],
+  "usage": {
+    "pagesUsing": [
+      "https://se.texacolubricants.com/sv_se/home/learning/about-our-brands/havoline/havoline-faqs.html",
+      "https://se.texacolubricants.com/sv_se/home/learning/about-our-brands/delo.html",
+      "https://se.texacolubricants.com/sv_se/home/products/*"
+    ],
+    "reuseCount": 195
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "product detail expandable panels (Tillampningar, Kundfordelar, Godkannanden, Prestanda)",
+      "FAQ question / answer lists",
+      "full-width show-more toggle revealing hidden content (show-more-bar)"
+    ],
+    "notSuitableFor": [
+      "tabbed interfaces",
+      "always-visible content lists"
+    ]
+  }
+}

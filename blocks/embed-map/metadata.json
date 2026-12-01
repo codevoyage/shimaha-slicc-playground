@@ -1,0 +1,27 @@
+{
+  "variantName": "embed-map",
+  "baseBlock": "embed",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "colorScheme": "dark",
+    "density": "minimal",
+    "hasGrid": false,
+    "imagePattern": "noimg",
+    "structure": "",
+    "purpose": "Embedded map (Google Maps store locator)"
+  },
+  "contentPattern": {
+    "structure": "one row: cell with the map link (Google Maps embed/search/place URL or any frameable https URL); optional cell with an accessible title"
+  },
+  "options": [],
+  "memberVariantIds": [
+    "v_d37dec9fefd4"
+  ],
+  "usage": {
+    "pagesUsing": [
+      "https://agibank.com.br/onde-encontrar"
+    ],
+    "reuseCount": 1
+  },
+  "reuseGuidance": "Store locator / location maps; iframe loads lazily near the viewport."
+}

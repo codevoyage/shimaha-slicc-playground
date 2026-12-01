@@ -1,0 +1,44 @@
+{
+  "variantName": "accordion-transcript",
+  "baseBlock": "accordion",
+  "canonicalModel": "standalone",
+  "version": "1.0.0",
+  "created": "2026-11-02T18:10:00.000Z",
+  "sourceContext": {
+    "originUrl": "https://www.suncorp.com.au/learn-about/my-car/safe-driving-tips.html",
+    "originPage": "4 safe driving tips even seasoned drivers forget (article)",
+    "blockPosition": "middle",
+    "sectionStyle": "article-sidebar"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "compact",
+    "purpose": "transcript-toggle",
+    "imagePattern": "none",
+    "layout": "inline text toggle with plus/minus icon, closed by default"
+  },
+  "contentPattern": {
+    "structure": "one row per panel: label cell ('Transcript') + body cell (paragraphs); single-cell rows default the label to 'Transcript'",
+    "rows": 1,
+    "items": 1
+  },
+  "options": [],
+  "memberVariantIds": [],
+  "reuseGuidance": {
+    "suitableFor": [
+      "video transcripts under an embedded video",
+      "single show/hide panels of long supporting text"
+    ],
+    "notSuitableFor": [
+      "FAQ lists with many bordered items",
+      "tabbed content"
+    ]
+  },
+  "usage": {
+    "pagesUsing": [
+      "/learn-about/my-car/safe-driving-tips"
+    ],
+    "reuseCount": 1,
+    "lastUsed": "2026-11-02T18:10:00.000Z"
+  }
+}

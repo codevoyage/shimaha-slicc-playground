@@ -1,0 +1,28 @@
+{
+  "variantName": "lead-form",
+  "baseBlock": "custom",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "dense",
+    "hasGrid": true,
+    "imagePattern": "noimg",
+    "structure": "text + heading + field + link + button + image",
+    "purpose": "Lead-capture form beside a photo; no submission backend"
+  },
+  "contentPattern": {
+    "structure": "rows: intro (text + heading); picture-only cell (photo); field rows label* | placeholder | options (type: email, tel, cpf, number, money, date, text, textarea; half); footer row legal text + CTA link (last link = submit)"
+  },
+  "options": [],
+  "memberVariantIds": [
+    "v_73baad058dfb"
+  ],
+  "usage": {
+    "pagesUsing": [
+      "https://agibank.com.br/emprestimo",
+      "https://agibank.com.br/emprestimo-pessoal"
+    ],
+    "reuseCount": 2
+  },
+  "reuseGuidance": "Lead capture forms; submit validates then navigates to the CTA link URL."
+}

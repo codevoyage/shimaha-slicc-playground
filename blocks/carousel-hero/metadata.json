@@ -1,0 +1,27 @@
+{
+  "variantName": "carousel-hero",
+  "baseBlock": "carousel",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "dense",
+    "hasGrid": false,
+    "imagePattern": "noimg",
+    "structure": "image + link + text + heading + button",
+    "purpose": "Homepage promo slider with prev/next arrows and dots"
+  },
+  "contentPattern": {
+    "structure": "one row per slide: image cell | content cell (heading, text, CTA); an optional second picture-only cell is the mobile image"
+  },
+  "options": [],
+  "memberVariantIds": [
+    "v_06d1a26dcc71"
+  ],
+  "usage": {
+    "pagesUsing": [
+      "https://agibank.com.br/"
+    ],
+    "reuseCount": 1
+  },
+  "reuseGuidance": "Page-opening rotating promos. Arrows/dots are generated, never authored. No autoplay."
+}

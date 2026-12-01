@@ -1,0 +1,16 @@
+{
+  "status": "success",
+  "url": "https://se.texacolubricants.com/sv_se/home/products/delo-600-adf-sae-15w-40.html",
+  "path": "sv-se/home/products/delo-600-adf-sae-15w-40",
+  "timestamp": "2026-11-11T19:10:32.814Z",
+  "title": "Delo 600 ADF SAE 15W-40 | Texaco Lubricants (se)",
+  "template": "product-detail",
+  "blocks": [
+    "carousel-equipment-types",
+    "columns-subnav",
+    "cards-icon-links",
+    "cards-icon-links",
+    "accordion"
+  ],
+  "importScript": "74fc37b9a4b2"
+}

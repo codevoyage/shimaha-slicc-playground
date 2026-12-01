@@ -1,0 +1,44 @@
+{
+  "variantName": "hero-video",
+  "baseBlock": "hero",
+  "version": "1.0.0",
+  "created": "2026-06-18T20:10:00.000Z",
+  "sourceContext": {
+    "originUrl": "https://www.mayoclinic.org/executive-health",
+    "originPage": "Executive Health landing page",
+    "blockPosition": "top"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "dark",
+    "density": "spacious",
+    "purpose": "video-hero",
+    "imagePattern": "large"
+  },
+  "contentPattern": {
+    "structure": "background video/poster + heading + subtitle",
+    "buttonCount": 0,
+    "imageCount": 1,
+    "videoCount": 1
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "landing pages with a full-bleed background video or image hero",
+      "campaign / program intro pages"
+    ],
+    "notSuitableFor": [
+      "text-only intro sections",
+      "pages without media backgrounds"
+    ]
+  },
+  "usage": {
+    "pagesUsing": [
+      "/executive-health",
+      "/learn-about/my-car/safe-driving-tips"
+    ],
+    "reuseCount": 2,
+    "lastUsed": "2026-11-02T18:05:44.000Z"
+  },
+  "canonicalModel": "standalone",
+  "options": [],
+  "memberVariantIds": []
+}

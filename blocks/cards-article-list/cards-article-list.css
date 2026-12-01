@@ -1,0 +1,50 @@
+.cards-article-list > ul {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cards-article-list .cards-article-list-item {
+  display: grid;
+  grid-template-columns: 96px 1fr;
+  align-items: start;
+  gap: 12px;
+}
+
+.cards-article-list .cards-article-list-image {
+  line-height: 0;
+}
+
+.cards-article-list .cards-article-list-image a {
+  display: block;
+}
+
+.cards-article-list .cards-article-list-image img {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+}
+
+.cards-article-list .cards-article-list-body > * {
+  margin: 0;
+}
+
+.cards-article-list .cards-article-list-title {
+  font-size: inherit;
+  line-height: 1.3;
+}
+
+.cards-article-list .cards-article-list-date {
+  margin-top: 4px;
+}
+
+/* tablet: wider main area, list can use a two-column grid */
+@media (width >= 600px) and (width < 900px) {
+  .cards-article-list > ul {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

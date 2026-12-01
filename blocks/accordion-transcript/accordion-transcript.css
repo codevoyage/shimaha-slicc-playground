@@ -1,0 +1,45 @@
+.accordion-transcript {
+  margin: 16px 0;
+}
+
+.accordion-transcript .accordion-transcript-item + .accordion-transcript-item {
+  margin-top: 16px;
+}
+
+.accordion-transcript .accordion-transcript-item-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 0;
+  cursor: pointer;
+  list-style: none;
+}
+
+.accordion-transcript .accordion-transcript-item-label::-webkit-details-marker {
+  display: none;
+}
+
+/* plus / minus toggle icon */
+.accordion-transcript .accordion-transcript-item-label::before {
+  content: '';
+  flex: none;
+  width: 16px;
+  height: 16px;
+  border: 1px solid currentcolor;
+  border-radius: 50%;
+  background:
+    linear-gradient(currentcolor, currentcolor) center / 8px 1px no-repeat,
+    linear-gradient(currentcolor, currentcolor) center / 1px 8px no-repeat;
+}
+
+.accordion-transcript .accordion-transcript-item[open] .accordion-transcript-item-label::before {
+  background: linear-gradient(currentcolor, currentcolor) center / 8px 1px no-repeat;
+}
+
+.accordion-transcript .accordion-transcript-item-body {
+  padding: 8px 0 0;
+}
+
+.accordion-transcript .accordion-transcript-item-body p {
+  margin: 0 0 0.8em;
+}

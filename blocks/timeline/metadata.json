@@ -1,0 +1,27 @@
+{
+  "variantName": "timeline",
+  "baseBlock": "custom",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "moderate",
+    "hasGrid": true,
+    "imagePattern": "noimg",
+    "structure": "image + heading + text",
+    "purpose": "Vertical timeline of dated entries (awards by year)"
+  },
+  "contentPattern": {
+    "structure": "one row per entry: logo picture cell | year cell | card cell (heading + text)"
+  },
+  "options": [],
+  "memberVariantIds": [
+    "v_f263f00965ab"
+  ],
+  "usage": {
+    "pagesUsing": [
+      "https://agibank.com.br/sobre/premiacoes"
+    ],
+    "reuseCount": 1
+  },
+  "reuseGuidance": "Chronological lists such as awards or company history."
+}

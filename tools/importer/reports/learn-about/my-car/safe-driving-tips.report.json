@@ -1,0 +1,17 @@
+{
+  "status": "success",
+  "url": "https://www.suncorp.com.au/learn-about/my-car/safe-driving-tips.html",
+  "path": "learn-about/my-car/safe-driving-tips",
+  "timestamp": "2026-11-05T22:49:01.319Z",
+  "title": "4 Safe Driving Tips Even Seasoned Drivers Forget | Suncorp Insurance",
+  "template": "learn-about-article",
+  "blocks": [
+    "hero-video",
+    "hero-video",
+    "embed-video",
+    "embed-video",
+    "accordion-transcript",
+    "latest-articles",
+    "latest-articles"
+  ]
+}

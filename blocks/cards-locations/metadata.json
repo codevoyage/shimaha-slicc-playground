@@ -1,0 +1,42 @@
+{
+  "variantName": "cards-locations",
+  "baseBlock": "cards",
+  "version": "1.0.0",
+  "created": "2026-06-18T20:10:00.000Z",
+  "sourceContext": {
+    "originUrl": "https://www.mayoclinic.org/executive-health",
+    "originPage": "Executive Health landing page",
+    "blockPosition": "middle"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "compact",
+    "purpose": "locations",
+    "imagePattern": "large"
+  },
+  "contentPattern": {
+    "structure": "image + location name + explore link",
+    "buttonCount": 0,
+    "linkCount": 1,
+    "imageCount": 1,
+    "items": 4
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "location / office grids",
+      "image + title + link card grids",
+      "evenly-sized item grids shown all at once"
+    ],
+    "notSuitableFor": [
+      "long article card lists with descriptions",
+      "interactive tabbed switchers"
+    ]
+  },
+  "usage": {
+    "pagesUsing": [
+      "/executive-health"
+    ],
+    "reuseCount": 1,
+    "lastUsed": "2026-06-18T20:10:00.000Z"
+  }
+}

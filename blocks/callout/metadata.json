@@ -1,0 +1,27 @@
+{
+  "variantName": "callout",
+  "baseBlock": "custom",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "moderate",
+    "hasGrid": false,
+    "imagePattern": "noimg",
+    "structure": "heading + text + link",
+    "purpose": "A bordered note box (e.g. privacy portal pointer)"
+  },
+  "contentPattern": {
+    "structure": "one row, one cell: heading, text with inline link"
+  },
+  "options": [],
+  "memberVariantIds": [
+    "v_4a3afe743bfe"
+  ],
+  "usage": {
+    "pagesUsing": [
+      "https://agibank.com.br/scr"
+    ],
+    "reuseCount": 1
+  },
+  "reuseGuidance": "Use for a short boxed notice; not for promotional CTAs (use cta-band / cta-banner)."
+}
