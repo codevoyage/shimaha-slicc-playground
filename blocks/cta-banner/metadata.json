@@ -1,0 +1,46 @@
+{
+  "variantName": "cta-banner",
+  "baseBlock": "support-cta",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "moderate",
+    "hasGrid": true,
+    "imagePattern": "noimg",
+    "structure": "heading + link + image",
+    "purpose": "Coloured panel with heading and CTA beside a photo"
+  },
+  "contentPattern": {
+    "structure": "one row: text cell (heading, optional subtitle, CTA link) | image cell (authored order is kept)"
+  },
+  "options": [
+    {
+      "class": "text-over-photo",
+      "label": "Text Over Photo"
+    },
+    {
+      "class": "green",
+      "label": "Green"
+    }
+  ],
+  "memberVariantIds": [
+    "v_359c5a5488b4",
+    "v_6ca69dda215c",
+    "v_a6797c225296-1"
+  ],
+  "usage": {
+    "pagesUsing": [
+      "https://agibank.com.br/",
+      "https://agibank.com.br/beneficio-inss",
+      "https://agibank.com.br/cartoes",
+      "https://agibank.com.br/conta-corrente",
+      "https://agibank.com.br/emprestimo",
+      "https://agibank.com.br/emprestimo-pessoal",
+      "https://agibank.com.br/pix",
+      "https://agibank.com.br/seguros",
+      "https://agibank.com.br/agibank"
+    ],
+    "reuseCount": 10
+  },
+  "reuseGuidance": "Photo CTA banner. `text-over-photo` puts the text on the photo; `green` is a colour modifier."
+}

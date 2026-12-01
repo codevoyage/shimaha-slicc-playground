@@ -1,0 +1,30 @@
+{
+  "variantName": "carousel-products",
+  "baseBlock": "carousel",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "moderate",
+    "hasGrid": true,
+    "imagePattern": "noimg",
+    "structure": "heading + text + link",
+    "purpose": "Sideways slider of product cards, 1/2/3 visible by viewport"
+  },
+  "contentPattern": {
+    "structure": "one row per card: optional picture cell | title + text + CTA link"
+  },
+  "options": [],
+  "memberVariantIds": [
+    "v_accb21144ba4"
+  ],
+  "usage": {
+    "pagesUsing": [
+      "https://agibank.com.br/beneficio-inss",
+      "https://agibank.com.br/cartoes",
+      "https://agibank.com.br/emprestimo",
+      "https://agibank.com.br/emprestimo-fgts"
+    ],
+    "reuseCount": 4
+  },
+  "reuseGuidance": "More product cards than fit in a row; controls hide when everything fits."
+}

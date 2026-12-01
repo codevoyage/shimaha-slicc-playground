@@ -1,0 +1,32 @@
+{
+  "variantName": "cards-steps",
+  "baseBlock": "cards",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "moderate",
+    "hasGrid": true,
+    "imagePattern": "noimg",
+    "structure": "text + link",
+    "purpose": "Numbered step cards"
+  },
+  "contentPattern": {
+    "structure": "one row per step: step text (number added from position), or a short number cell | step text"
+  },
+  "options": [],
+  "memberVariantIds": [
+    "v_4c64ed12ad39",
+    "v_4c64ed12ad39-1"
+  ],
+  "usage": {
+    "pagesUsing": [
+      "https://agibank.com.br/beneficio-inss",
+      "https://agibank.com.br/cartoes",
+      "https://agibank.com.br/conta-corrente",
+      "https://agibank.com.br/pix",
+      "https://agibank.com.br/emprestimo-fgts"
+    ],
+    "reuseCount": 5
+  },
+  "reuseGuidance": "Sequential how-to steps; numbering is automatic."
+}

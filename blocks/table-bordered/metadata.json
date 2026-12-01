@@ -1,0 +1,27 @@
+{
+  "variantName": "table-bordered",
+  "baseBlock": "table",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "minimal",
+    "hasGrid": false,
+    "imagePattern": "noimg",
+    "structure": "table",
+    "purpose": "Bordered data table"
+  },
+  "contentPattern": {
+    "structure": "one row per table row, one cell per column; first row is the header"
+  },
+  "options": [],
+  "memberVariantIds": [
+    "v_a6797c225296"
+  ],
+  "usage": {
+    "pagesUsing": [
+      "https://agibank.com.br/politicas-de-privacidade"
+    ],
+    "reuseCount": 1
+  },
+  "reuseGuidance": "Legal/data tables with full borders."
+}

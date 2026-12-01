@@ -1,0 +1,45 @@
+{
+  "variantName": "cards-article-list",
+  "baseBlock": "cards",
+  "canonicalModel": "standalone",
+  "version": "1.0.0",
+  "created": "2026-11-02T18:10:00.000Z",
+  "sourceContext": {
+    "originUrl": "https://www.suncorp.com.au/learn-about/my-car/safe-driving-tips.html",
+    "originPage": "4 safe driving tips even seasoned drivers forget (article)",
+    "blockPosition": "sidebar",
+    "sectionStyle": "article-sidebar"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "compact",
+    "purpose": "related-articles-list",
+    "imagePattern": "thumbnail",
+    "layout": "narrow vertical stack, small thumbnail left of linked title and date"
+  },
+  "contentPattern": {
+    "structure": "one row per article: image cell (thumbnail) + body cell (linked title, date)",
+    "items": 4,
+    "linkCount": 1,
+    "imageCount": 1
+  },
+  "options": [],
+  "memberVariantIds": [],
+  "reuseGuidance": {
+    "suitableFor": [
+      "'Latest articles' / related articles sidebars",
+      "compact teaser lists with thumbnail, title and date"
+    ],
+    "notSuitableFor": [
+      "full-width card grids (use cards / cards-locations)",
+      "teasers with descriptions and CTA buttons"
+    ]
+  },
+  "usage": {
+    "pagesUsing": [
+      "/learn-about/my-car/safe-driving-tips"
+    ],
+    "reuseCount": 1,
+    "lastUsed": "2026-11-02T18:10:00.000Z"
+  }
+}

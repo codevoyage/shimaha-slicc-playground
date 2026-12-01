@@ -1,0 +1,16 @@
+{
+  "status": "success",
+  "url": "https://se.texacolubricants.com/sv_se/home/products/gst-advantage-ro.html",
+  "path": "sv-se/home/products/gst-advantage-ro",
+  "timestamp": "2026-11-11T19:00:44.830Z",
+  "title": "GST Advantage RO | Texaco Lubricants (se)",
+  "template": "product-detail",
+  "blocks": [
+    "columns-subnav",
+    "cards-icon-links",
+    "cards-icon-links",
+    "carousel-equipment-types",
+    "accordion"
+  ],
+  "importScript": "74fc37b9a4b2"
+}

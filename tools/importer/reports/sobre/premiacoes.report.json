@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "url": "https://agibank.com.br/sobre/premiacoes",
+  "path": "sobre/premiacoes",
+  "timestamp": "2026-11-20T01:51:32.763Z",
+  "title": "Agibank",
+  "template": "about",
+  "blocks": [
+    "hero-banner",
+    "timeline"
+  ],
+  "importScript": "37f1eb1fdf15"
+}

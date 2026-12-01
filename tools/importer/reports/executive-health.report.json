@@ -1,0 +1,18 @@
+{
+  "status": "success",
+  "url": "https://www.mayoclinic.org/executive-health",
+  "path": "executive-health",
+  "timestamp": "2026-06-18T20:54:53.147Z",
+  "title": "Executive Health Program - Mayo Clinic",
+  "template": "executive-health-home",
+  "blocks": [
+    "columns-subnav",
+    "columns-subnav",
+    "hero-video",
+    "columns-feature",
+    "columns-feature",
+    "columns-header",
+    "cards-locations",
+    "support-cta-blue"
+  ]
+}

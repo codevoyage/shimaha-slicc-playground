@@ -1,0 +1,16 @@
+{
+  "status": "success",
+  "url": "https://se.texacolubricants.com/sv_se/home/products/havoline-prods-bm-sae-5w-30.html",
+  "path": "sv-se/home/products/havoline-prods-bm-sae-5w-30",
+  "timestamp": "2026-11-11T19:13:36.410Z",
+  "title": "Havoline ProDS BM SAE 5W-30 | Texaco Lubricants (se)",
+  "template": "product-detail",
+  "blocks": [
+    "columns-subnav",
+    "cards-icon-links",
+    "cards-icon-links",
+    "carousel-equipment-types",
+    "accordion"
+  ],
+  "importScript": "74fc37b9a4b2"
+}

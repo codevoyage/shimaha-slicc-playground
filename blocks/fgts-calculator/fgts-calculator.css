@@ -1,0 +1,157 @@
+/* fgts-calculator: values from the source computed styles (agibank.com.br/emprestimo-fgts) */
+.fgts-calculator {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 64px;
+  color: var(--text-color);
+  font-size: var(--body-font-size-m);
+  line-height: 24px;
+}
+
+/* form column: fields 310px wide, centered */
+.fgts-calculator .fgts-calculator-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  margin: 0;
+}
+
+.fgts-calculator .fgts-calculator-field {
+  display: flex;
+  flex-direction: column;
+  width: 310px;
+  max-width: 100%;
+}
+
+.fgts-calculator .fgts-calculator-field label {
+  color: var(--color-primary-100);
+  font-size: var(--body-font-size-m);
+  font-weight: 500;
+  line-height: 24px;
+}
+
+.fgts-calculator .fgts-calculator-field select,
+.fgts-calculator .fgts-calculator-field input {
+  box-sizing: border-box;
+  width: 100%;
+  height: 40px;
+  margin: 0;
+  padding: 8px 12px;
+  border: 0;
+  border-radius: 8px;
+  outline: 1px solid var(--color-primary-100);
+  outline-offset: 0;
+  background-color: transparent;
+  color: var(--color-primary-100);
+  font: inherit;
+  font-size: var(--body-font-size-m);
+  line-height: 24px;
+  transition: box-shadow 0.2s;
+}
+
+/* select: 6px radius and a 12px primary-200 chevron, 12px from the right edge */
+.fgts-calculator .fgts-calculator-field select {
+  appearance: none;
+  padding-right: 36px;
+  border-radius: 6px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cpath fill='%230033b0' d='M257.9 432c-22.5 0-30.9-5.7-43.8-18.8L10.1 206.1c-14.5-14.7-12.4-31.6 0-43l16.6-15.2c12.1-11 28.5-10.4 40.4 0L257.2 314.4l189.9-166c11.9-10.4 29-11.5 40.4 0l14.6 14.6c11.8 11.8 14.4 28 0 43L301.8 413.3c-13 13.2-21.6 18.8-43.9 18.8z'/%3E%3C/svg%3E");
+  background-position: right 12px center;
+  background-repeat: no-repeat;
+  background-size: 12px 12px;
+  cursor: pointer;
+}
+
+.fgts-calculator .fgts-calculator-invalid input {
+  outline-width: 2px;
+}
+
+.fgts-calculator .fgts-calculator-field select:focus-visible,
+.fgts-calculator .fgts-calculator-field input:focus-visible {
+  box-shadow: 0 0 0 2px var(--color-primary-100);
+}
+
+/* hint: 8px below the input; the source keeps an empty 8px error slot under it */
+.fgts-calculator .fgts-calculator-hint {
+  margin: 8px 0;
+  color: var(--color-primary-100);
+  font-size: var(--body-font-size-s);
+  line-height: 20px;
+}
+
+/* result: blue rounded box, white centered text */
+.fgts-calculator .fgts-calculator-result {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 300px;
+  max-width: 400px;
+  margin-inline: auto;
+  padding: 16px 80px;
+  border-radius: 12px;
+  background-color: var(--color-primary-100);
+  color: var(--background-color);
+  text-align: center;
+}
+
+.fgts-calculator .fgts-calculator-result p {
+  margin: 0;
+}
+
+.fgts-calculator .fgts-calculator-result-label {
+  font-weight: 700;
+  line-height: 24px;
+}
+
+.fgts-calculator .fgts-calculator-result .fgts-calculator-amount {
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 32px;
+}
+
+.fgts-calculator .fgts-calculator-result .fgts-calculator-cta {
+  display: flex;
+}
+
+/* CTA: white inverted trapezoid, lime on hover (global .button.secondary shape) */
+main .fgts-calculator a.button.secondary:any-link {
+  width: 100%;
+  background-color: var(--background-color);
+  color: var(--color-primary-100);
+}
+
+main .fgts-calculator a.button.secondary:hover,
+main .fgts-calculator a.button.secondary:focus-visible {
+  background-color: var(--color-success-100);
+  color: var(--color-primary-300);
+}
+
+@media (width >= 900px) {
+  /* the source row shrinks to its content and sits centered */
+  .fgts-calculator {
+    flex-direction: row;
+    width: fit-content;
+    max-width: 100%;
+    margin-inline: auto;
+  }
+
+  .fgts-calculator .fgts-calculator-form {
+    flex: 0 0 auto;
+  }
+
+  /* source box: 393px beside the 310px form (767px row minus form and 64px gap) */
+  .fgts-calculator .fgts-calculator-result {
+    flex: 0 1 auto;
+    width: 393px;
+    margin-inline: 0;
+    padding: 24px 80px;
+  }
+
+  .fgts-calculator .fgts-calculator-result .fgts-calculator-amount {
+    font-size: 30px;
+    line-height: 36px;
+  }
+}

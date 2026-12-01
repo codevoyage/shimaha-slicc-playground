@@ -1,12 +1,75 @@
+/*
+ * Brand tokens for Agibank (agibank.com.br).
+ * Values come from computed styles of https://agibank.com.br/beneficio-inss
+ * and /seguros (migration-work/brand.json plus manual measurements).
+ * Source palette: primary-50 #ecf1ff, primary-100 #0064f5, primary-200 #0033b0,
+ * primary-300 #000f44, success-100 #77df40, support-150 #f3f3f3.
+ */
+
 :root {
-  --heading-font-family: "ProximaNova", "Kumbh Sans", -apple-system, "Segoe UI", sans-serif;
-  --body-font-family: "ProximaNova", "Kumbh Sans", -apple-system, "Segoe UI", sans-serif;
-  --background-color: rgb(255, 255, 255);
-  --text-color: rgb(33, 37, 41);
-  --link-color: rgb(75, 82, 83);
-  --link-hover-color: rgb(33, 37, 41);
-  --section-padding: 0px;
-  --nav-height: 36px;
+  /* fonts: Agibank Sans variable font, self-hosted in fonts.css */
+  --body-font-family: "Agibank Sans", "Agibank Sans Fallback", arial, sans-serif;
+  --heading-font-family: "Agibank Sans", "Agibank Sans Fallback", arial, sans-serif;
+
+  /* brand palette */
+  --color-primary-50: #ecf1ff;
+  --color-primary-100: #0064f5;
+  --color-primary-200: #0033b0;
+  --color-primary-300: #000f44;
+  --color-success-100: #77df40;
+  --color-success-band: #7ce045;
+  --color-support-150: #f3f3f3;
+  --color-support-100: #e1e1e1;
+  --color-neutral-700: #2f3039;
+
+  /* colors */
+  --background-color: #fff;
+  --text-color: #0a0a0a;
+  --heading-color: var(--color-primary-100);
+  --link-color: var(--color-primary-100);
+  --link-hover-color: var(--color-primary-100);
+  --light-color: var(--color-support-150);
+  --dark-color: var(--color-primary-300);
+
+  /* body sizes */
+  --body-font-size-l: 18px;
+  --body-font-size-m: 16px;
+  --body-font-size-s: 14px;
+  --body-font-size-xs: 12px;
+  --body-line-height: 1.5;
+
+  /* heading sizes, mobile first (desktop values from 900px) */
+  --heading-font-size-xxl: 34px;
+  --heading-font-size-xl: 30px;
+  --heading-font-size-l: 20px;
+  --heading-font-size-m: 18px;
+  --heading-font-size-s: 16px;
+  --heading-font-size-xs: 14px;
+  --heading-line-height: 1.2;
+
+  /* layout */
+  --content-max-width: 1400px;
+  --section-spacing: 40px;
+  --section-padding: 40px;
+  --section-inline-padding: 16px;
+
+  /* motion */
+  --ease-standard: cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* nav height: migrated header is 80px at every width */
+  --nav-height: 80px;
 }
 
-html, body { overflow: auto !important; }
+@media (width >= 900px) {
+  :root {
+    --body-font-size-l: 20px;
+    --heading-font-size-xxl: 44px;
+    --heading-font-size-xl: 48px;
+    --heading-font-size-l: 22px;
+    --heading-font-size-m: 20px;
+    --heading-font-size-s: 18px;
+    --heading-font-size-xs: 16px;
+    --heading-line-height: 1.1;
+    --section-inline-padding: 40px;
+  }
+}

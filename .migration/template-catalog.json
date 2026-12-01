@@ -1,0 +1,57 @@
+{
+  "templates": [
+    {
+      "name": "homepage",
+      "representativePages": [
+        "https://www.wknd-trendsetters.site/",
+        "https://www.wknd-trendsetters.site/fashion-trends-young-adults-casual-sport"
+      ],
+      "urls": [
+        "https://www.wknd-trendsetters.site/",
+        "https://www.wknd-trendsetters.site/fashion-trends-of-the-season",
+        "https://www.wknd-trendsetters.site/fashion-trends-young-adults",
+        "https://www.wknd-trendsetters.site/fashion-trends-young-adults-casual-sport"
+      ],
+      "description": "Landing page with hero image, heading, and call-to-action"
+    },
+    {
+      "name": "content-listing",
+      "representativePages": [
+        "https://www.wknd-trendsetters.site/blog",
+        "https://www.wknd-trendsetters.site/case-studies"
+      ],
+      "urls": [
+        "https://www.wknd-trendsetters.site/blog",
+        "https://www.wknd-trendsetters.site/case-studies",
+        "https://www.wknd-trendsetters.site/fashion-insights"
+      ],
+      "description": "Listing page with hero, featured content, article grid, and CTA section"
+    },
+    {
+      "name": "blog-article",
+      "representativePages": [
+        "https://www.wknd-trendsetters.site/blog/ace-pro-court-polo"
+      ],
+      "urls": [
+        "https://www.wknd-trendsetters.site/blog/ace-pro-court-polo",
+        "https://www.wknd-trendsetters.site/blog/fashion-blog-post",
+        "https://www.wknd-trendsetters.site/blog/fashion-trends-young-culture",
+        "https://www.wknd-trendsetters.site/blog/fashion-trends-young-style",
+        "https://www.wknd-trendsetters.site/blog/flip-flop-summer-style",
+        "https://www.wknd-trendsetters.site/blog/latest-trends-young-casual-fashion",
+        "https://www.wknd-trendsetters.site/blog/street-style-trends"
+      ],
+      "description": "Blog post with hero image and inline content images"
+    },
+    {
+      "name": "faq",
+      "representativePages": [
+        "https://www.wknd-trendsetters.site/faq"
+      ],
+      "urls": [
+        "https://www.wknd-trendsetters.site/faq"
+      ],
+      "description": "FAQ page with hero, accordion, feature cards, and CTA section"
+    }
+  ]
+}

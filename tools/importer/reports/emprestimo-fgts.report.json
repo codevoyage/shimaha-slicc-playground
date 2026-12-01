@@ -1,0 +1,18 @@
+{
+  "status": "success",
+  "url": "https://agibank.com.br/emprestimo-fgts",
+  "path": "emprestimo-fgts",
+  "timestamp": "2026-11-20T03:33:37.344Z",
+  "title": "Empréstimo FGTS - Simule e contrate online | Agibank",
+  "template": "product-landing",
+  "blocks": [
+    "hero-banner",
+    "carousel-products",
+    "cards-product",
+    "cards-product",
+    "cards-steps",
+    "columns-promo",
+    "fgts-calculator"
+  ],
+  "importScript": "35f79571da7d"
+}

@@ -1,0 +1,28 @@
+{
+  "variantName": "columns-comparison",
+  "baseBlock": "columns",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "moderate",
+    "hasGrid": true,
+    "imagePattern": "noimg",
+    "structure": "heading + text + link",
+    "purpose": "Two fixed side-by-side comparison panels"
+  },
+  "contentPattern": {
+    "structure": "one row, one cell per panel: heading, text or list, optional button"
+  },
+  "options": [],
+  "memberVariantIds": [
+    "v_92cda111b934"
+  ],
+  "usage": {
+    "pagesUsing": [
+      "https://agibank.com.br/beneficio-inss",
+      "https://agibank.com.br/emprestimo-pessoal"
+    ],
+    "reuseCount": 2
+  },
+  "reuseGuidance": "Contrasting two audiences or options (e.g. client / not yet client)."
+}

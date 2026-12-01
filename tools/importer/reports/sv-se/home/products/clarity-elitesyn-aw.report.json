@@ -1,0 +1,16 @@
+{
+  "status": "success",
+  "url": "https://se.texacolubricants.com/sv_se/home/products/clarity-elitesyn-aw.html",
+  "path": "sv-se/home/products/clarity-elitesyn-aw",
+  "timestamp": "2026-11-11T18:58:44.205Z",
+  "title": "Clarity EliteSyn AW | Texaco Lubricants (se)",
+  "template": "product-detail",
+  "blocks": [
+    "carousel-equipment-types",
+    "columns-subnav",
+    "cards-icon-links",
+    "cards-icon-links",
+    "accordion"
+  ],
+  "importScript": "74fc37b9a4b2"
+}

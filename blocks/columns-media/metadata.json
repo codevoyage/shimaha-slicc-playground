@@ -1,0 +1,52 @@
+{
+  "variantName": "columns-media",
+  "baseBlock": "columns",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "moderate",
+    "hasGrid": true,
+    "imagePattern": "noimg",
+    "structure": "heading + text + image",
+    "purpose": "Text beside an image or illustration"
+  },
+  "contentPattern": {
+    "structure": "one row: image cell | text cell(s) (heading, text, optional CTA); extra text cells become sub-columns"
+  },
+  "options": [
+    {
+      "class": "boxed",
+      "label": "Boxed"
+    },
+    {
+      "class": "dark",
+      "label": "Dark"
+    },
+    {
+      "class": "outlined",
+      "label": "Outlined"
+    }
+  ],
+  "memberVariantIds": [
+    "v_f528fe4a5b90",
+    "v_24365bc860e4",
+    "v_8055130b22c0",
+    "v_846645b77750",
+    "v_8c2d1ae06aed",
+    "v_c7427660d2a6",
+    "v_df5d988d498f"
+  ],
+  "usage": {
+    "pagesUsing": [
+      "https://agibank.com.br/beneficio-inss",
+      "https://agibank.com.br/cartoes",
+      "https://agibank.com.br/conta-corrente",
+      "https://agibank.com.br/seguros",
+      "https://agibank.com.br/agibank",
+      "https://agibank.com.br/",
+      "https://agibank.com.br/scr"
+    ],
+    "reuseCount": 10
+  },
+  "reuseGuidance": "Mid-page media + text. `boxed` = filled panel, `dark` = dark panel, `outlined` = bordered card."
+}

@@ -1,0 +1,18 @@
+{
+  "status": "success",
+  "url": "https://agibank.com.br/pix",
+  "path": "pix",
+  "timestamp": "2026-11-20T03:34:02.111Z",
+  "title": "Pix | Agibank",
+  "template": "product-landing",
+  "blocks": [
+    "hero-banner",
+    "cards-product",
+    "cards-product",
+    "cards-steps",
+    "faq-accordion",
+    "cta-banner",
+    "columns-promo"
+  ],
+  "importScript": "35f79571da7d"
+}

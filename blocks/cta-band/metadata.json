@@ -1,0 +1,27 @@
+{
+  "variantName": "cta-band",
+  "baseBlock": "custom",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "moderate",
+    "hasGrid": false,
+    "imagePattern": "noimg",
+    "structure": "heading + text + link",
+    "purpose": "Full-width coloured band with heading, text and a button"
+  },
+  "contentPattern": {
+    "structure": "one row: heading + text cell | button link cell (link-only paragraphs anywhere become the actions)"
+  },
+  "options": [],
+  "memberVariantIds": [
+    "v_e8801e3baee1"
+  ],
+  "usage": {
+    "pagesUsing": [
+      "https://agibank.com.br/seguros"
+    ],
+    "reuseCount": 1
+  },
+  "reuseGuidance": "Slim call-to-action strip; for a photo CTA use cta-banner."
+}

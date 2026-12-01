@@ -1,0 +1,21 @@
+{
+  "status": "success",
+  "url": "https://agibank.com.br/beneficio-inss",
+  "path": "beneficio-inss",
+  "timestamp": "2026-11-20T03:33:21.437Z",
+  "title": "Benefício INSS | Agibank",
+  "template": "product-landing",
+  "blocks": [
+    "hero-banner",
+    "columns-media",
+    "carousel-products",
+    "cards-product",
+    "cards-product",
+    "columns-comparison",
+    "cards-steps",
+    "faq-accordion",
+    "cta-banner",
+    "columns-promo"
+  ],
+  "importScript": "35f79571da7d"
+}

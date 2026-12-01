@@ -1,0 +1,37 @@
+{
+  "variantName": "columns-header",
+  "baseBlock": "columns",
+  "version": "1.0.0",
+  "created": "2026-06-18T20:10:00.000Z",
+  "sourceContext": {
+    "originUrl": "https://www.mayoclinic.org/executive-health",
+    "originPage": "Executive Health landing page",
+    "blockPosition": "middle"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "compact",
+    "purpose": "section-header",
+    "imagePattern": "noimg"
+  },
+  "contentPattern": {
+    "structure": "heading | call-to-action button (space-between)",
+    "buttonCount": 1,
+    "imageCount": 0
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "section intro header rows (heading + action)",
+      "introducing a grid or list below with a CTA"
+    ],
+    "notSuitableFor": [
+      "image + text feature rows",
+      "multi-column body content"
+    ]
+  },
+  "usage": {
+    "pagesUsing": ["/executive-health"],
+    "reuseCount": 1,
+    "lastUsed": "2026-06-18T20:10:00.000Z"
+  }
+}

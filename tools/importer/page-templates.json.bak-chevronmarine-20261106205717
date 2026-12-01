@@ -1,0 +1,355 @@
+{
+  "metadata": {
+    "projectType": "da"
+  },
+  "templates": [
+    {
+      "name": "landing-page",
+      "urls": [
+        "https://www.chevronmarineproducts.com/",
+        "https://www.chevronmarineproducts.com/en_mp/home.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/about-us/health-safety-environment.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/accessibility.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/events/events.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/fuel-ports/fuels-contact-list.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/fuel-ports/fuels-products/fuel-tos-cmp.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/fuel-ports/fuels/conversion-charts.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/fuel-ports/fuels/glossary.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/innovation/technical-bulletins.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/lubricant-ports.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/products/lubricant_products/product_category.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/products/product-locator.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/products/products.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/products/terms-of-sale.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/products/xli-water-treatments.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/resources/Press-Releases.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/resources/Press-Releases/news-release-fuel-flexibility-benefits-of-new-oil-highlighted-in-white-paper.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/resources/chevron-marine-lubricants-white-papers.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/resources/chevron-marine-lubricants-white-papers/chevron-marine-lubricants-white-paper-assesses-future-cylinder-oil-needs.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/resources/customer-benefit-testimonials.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/resources/interviews/q-and-a-with-pat-mccloud-gm-for-europe-and-global-marine-lubricants.html"
+      ],
+      "coverageGaps": [],
+      "description": "Landing and category page: hero carousel, product card rows, feature columns and promo strips",
+      "blocks": []
+    },
+    {
+      "name": "contact-page",
+      "urls": [
+        "https://www.chevronmarineproducts.com/en_mp/home/about-us/contact-us.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/about-us/contact-us/technical-support.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/contact-us.html"
+      ],
+      "coverageGaps": [],
+      "description": "Contact page: support sections with icon tiles, office address columns and enquiry forms",
+      "blocks": []
+    },
+    {
+      "name": "about-page",
+      "urls": [
+        "https://www.chevronmarineproducts.com/en_mp/home/about-us.html"
+      ],
+      "coverageGaps": [],
+      "description": "About page: video intro, long text with images, timeline carousel and teaser columns",
+      "blocks": []
+    },
+    {
+      "name": "events-page",
+      "urls": [
+        "https://www.chevronmarineproducts.com/en_mp/home/events.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/events/nor-shipping-2023.html"
+      ],
+      "coverageGaps": [],
+      "description": "Events hub: hero banner, event timeline and teaser feature columns",
+      "blocks": []
+    },
+    {
+      "name": "fuel-ports-page",
+      "urls": [
+        "https://www.chevronmarineproducts.com/en_mp/home/fuel-ports/fuels-products.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/fuel-ports/safety-data-sheets.html"
+      ],
+      "coverageGaps": [],
+      "description": "Fuels page: hero banner, product tabs, benefit cards, interactive port locator map, spec tables and downloads",
+      "blocks": []
+    },
+    {
+      "name": "innovation-feature",
+      "urls": [
+        "https://www.chevronmarineproducts.com/en_mp/home/innovation/one-port.html"
+      ],
+      "coverageGaps": [],
+      "description": "Innovation feature: video above a long text story",
+      "blocks": []
+    },
+    {
+      "name": "notice-page",
+      "urls": [
+        "https://www.chevronmarineproducts.com/en_mp/home/lubricants-services/-important--change-to-the-fast--family-of-products.html"
+      ],
+      "coverageGaps": [],
+      "description": "Short notice page: badge graphic beside text with addresses and a download link",
+      "blocks": []
+    },
+    {
+      "name": "service-guide",
+      "urls": [
+        "https://www.chevronmarineproducts.com/en_mp/home/lubricants-services/dot-fast/how-dotfast-works.html"
+      ],
+      "coverageGaps": [],
+      "description": "Service how-to guide: video, step text, document cards and address columns",
+      "blocks": []
+    },
+    {
+      "name": "service-page",
+      "urls": [
+        "https://www.chevronmarineproducts.com/en_mp/home/lubricants-services/dot-fast.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/lubricants-services/fast-onboard.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/lubricants-services/fast.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/products/lubricant_products/product_category/auxiliary_products.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/products/lubricant_products/product_category/compressor_oils.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/products/lubricant_products/product_category/coolants_specialty_products.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/products/lubricant_products/product_category/coolants_specialty_products/coolants.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/products/lubricant_products/product_category/coolants_specialty_products/specialty_products.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/products/lubricant_products/product_category/environmentally_acceptable_lubricants.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/products/lubricant_products/product_category/gear_oils.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/products/lubricant_products/product_category/greases_open_gear_lubricants.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/products/lubricant_products/product_category/greases_open_gear_lubricants/calcium.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/products/lubricant_products/product_category/greases_open_gear_lubricants/lithium.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/products/lubricant_products/product_category/greases_open_gear_lubricants/lithium_complex.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/products/lubricant_products/product_category/greases_open_gear_lubricants/polyurea.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/products/lubricant_products/product_category/hydraulic_oils.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/products/lubricant_products/product_category/main_engine_oils.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/products/lubricant_products/product_category/main_engine_oils/high_speed_four_stroke_engines.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/products/lubricant_products/product_category/main_engine_oils/medium_speed_four_stroke_trunk_piston_engines.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/products/lubricant_products/product_category/main_engine_oils/slow_speed_two_stroke_crosshead_engines.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/products/lubricant_products/product_category/turbine_oils.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/resources/articles/taro-ultra-advanced-40-supports-global-emissions-goals.html"
+      ],
+      "coverageGaps": [],
+      "description": "Service or category page: product image beside text, benefit columns, video and links",
+      "blocks": []
+    },
+    {
+      "name": "service-product-page",
+      "urls": [
+        "https://www.chevronmarineproducts.com/en_mp/home/lubricants-services/fast-xrf-onboard.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/resources/Press-Releases/chevron-cylinder-oil-delivers-efficiency.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/resources/Press-Releases/chevron-expands-supply-of-marine-lubricants-to-include-port-elizabeth.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/resources/Press-Releases/chevron-marine-products-spotlights-hdax-9700.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/resources/Press-Releases/chevrons-taro-ultra-advanced-40-granted-gas-validation-status-by-wingd.html"
+      ],
+      "coverageGaps": [],
+      "description": "Service product page: product image above title, feature text and validation details",
+      "blocks": []
+    },
+    {
+      "name": "app-feature-page",
+      "urls": [
+        "https://www.chevronmarineproducts.com/en_mp/home/lubricants-services/introducing-the-fast--onboard-app.html"
+      ],
+      "coverageGaps": [],
+      "description": "App feature page: hero banner, app screenshot columns and download links",
+      "blocks": []
+    },
+    {
+      "name": "services-overview",
+      "urls": [
+        "https://www.chevronmarineproducts.com/en_mp/home/lubricants-services/lubricants-services.html"
+      ],
+      "coverageGaps": [],
+      "description": "Services overview: service cards, video, downloads and address columns",
+      "blocks": []
+    },
+    {
+      "name": "product-detail",
+      "urls": [
+        "https://www.chevronmarineproducts.com/en_mp/home/products/lubricant_products/black-pearl-sri-2.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/products/lubricant_products/capella_-a-68.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/products/lubricant_products/capella_-hfc.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/products/lubricant_products/capella_-low-temp-ab-68.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/products/lubricant_products/capella_-wf-32_-68.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/products/lubricant_products/cetus-elitesyn-mgx.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/products/lubricant_products/cetus-vdl-100.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/products/lubricant_products/cetus_-de-100.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/products/lubricant_products/cetus_-pag.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/products/lubricant_products/clarity_-synthetic-ea-hydraulic-oil-100.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/products/lubricant_products/clarity_-synthetic-hydraulic-oil-aw.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/products/lubricant_products/delo_-100-motor-oil-sae-40.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/products/lubricant_products/delo_-1000-marine.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/products/lubricant_products/delo_-400-mgx-sae-15w-40.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/products/lubricant_products/delo_-gear-ep-5-sae-80w-90.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/products/lubricant_products/delo_-gold-ultra-sae-15w-40.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/products/lubricant_products/delo_-xlc-antifreezecoolant--concentrate.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/products/lubricant_products/delo_-xli-corrosion-inhibitor--concentrate.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/products/lubricant_products/envirologic-gear-oil.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/products/lubricant_products/hdax_-5200-low-ash-gas-engine-oil-sae-40.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/products/lubricant_products/hdax_-9700-sae-40.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/products/lubricant_products/hydraulic-oil-5606.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/products/lubricant_products/marfak-bio-elitesyn-hd.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/products/lubricant_products/marfak-xd-2-m3.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/products/lubricant_products/mcla.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/products/lubricant_products/meropa_-elitesyn-ws.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/products/lubricant_products/meropa_-elitesyn-xm.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/products/lubricant_products/meropa_-mg.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/products/lubricant_products/meropa_.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/products/lubricant_products/multifak-ep-2-m3.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/products/lubricant_products/multifak_-ep.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/products/lubricant_products/rando_-hdz.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/products/lubricant_products/regal_-r_o.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/products/lubricant_products/rust-proof-compound-l.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/products/lubricant_products/starplex-syn-hd-15.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/products/lubricant_products/starplex_-ep2.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/products/lubricant_products/starplex_-hm-3.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/products/lubricant_products/taro-ultra-advanced-40.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/products/lubricant_products/taro-xp-series.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/products/lubricant_products/taro_-dp-and-xl-series.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/products/lubricant_products/taro_-ultra-100.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/products/lubricant_products/taro_-ultra-140.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/products/lubricant_products/taro_-ultra-40.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/products/lubricant_products/taro_-ultra-70.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/products/lubricant_products/texamatic-1888.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/products/lubricant_products/texatherm_-32-_-46.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/products/lubricant_products/veritas-800a-marine-30.html"
+      ],
+      "coverageGaps": [],
+      "description": "Lubricant product detail: product image, title, PDS/SDS download buttons, characteristics spec table and benefit list",
+      "blocks": []
+    },
+    {
+      "name": "product-listing",
+      "urls": [
+        "https://www.chevronmarineproducts.com/en_mp/home/products/lubricant_products.html"
+      ],
+      "coverageGaps": [],
+      "description": "Product listing: filterable grid of product promo cards",
+      "blocks": []
+    },
+    {
+      "name": "product-family",
+      "urls": [
+        "https://www.chevronmarineproducts.com/en_mp/home/products/taro-ultra-marine-engine-lubricants.html"
+      ],
+      "coverageGaps": [],
+      "description": "Product family page: video, family intro text, product range tables",
+      "blocks": []
+    },
+    {
+      "name": "resource-downloads",
+      "urls": [
+        "https://www.chevronmarineproducts.com/en_mp/home/resources/additional-resources.html"
+      ],
+      "coverageGaps": [],
+      "description": "Resource downloads: grid of downloadable document cards",
+      "blocks": []
+    },
+    {
+      "name": "article",
+      "urls": [
+        "https://www.chevronmarineproducts.com/en_mp/home/resources/articles/advanced-lubrication-vital-for-flexible-fuels-success-in-cruise-shipping.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/resources/articles/chevron-outlines-lower-carbon-marine-fuel-pathways-at-hamburg-seminar.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/resources/articles/chevron-sailing-a-collaborative-route-to-support-maritimes-lower-carbon-future.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/resources/articles/developing-new-lubricants-for-the-future.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/resources/articles/from-concept-to-completion-the-commercialization-of-new-lubricants.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/resources/articles/global-impact-women-leaders-driving-change-and-innovation-at-chevron.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/resources/articles/ibc-lubricant-supply-gulf-coast-texas.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/resources/articles/logistics-and-aftercare.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/resources/articles/lubrication-considerations-for-ships-using-emerging-marine-fuels.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/resources/articles/the-complex-world-of-lubricant-testing.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/resources/articles/viscosity-classifications.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/resources/featured-ports/chevron-marine-lubricants-supports-singapore-port-success.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/resources/featured-ports/expanding-offshore-supply-capabilities-in-houston.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/resources/Press-Releases/chevrons-collaborative-technical-event-with-petrol-ofisi.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/resources/Press-Releases/new-gm-for-global-marine-to-spearhead-business-growth.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/resources/Press-Releases/news-release-chevron-marine-launches-clarity-synthetic-ea-grease-0.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/resources/Press-Releases/news-release-chevron-supplies-first-stem-of-40-bn-category-ii-lube-oil.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/resources/Press-Releases/news-release-wingd-issues-nol-for-chevrons-taro-ultra-advanced-40.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/resources/featured-ports/busan-and-beyond-an-advanced-lubricant-supply-chain.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/resources/interviews/how-chevron-is-supporting-shipping-customers-as-the-industry-evolves.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/resources/featured-ports/taro-ultra-advanced-40-lands-in-port-of-tampa.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/lubricants-services/fast-shipping-guide.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/resources/updates/chevron-marine-products-introduction-and-sunset.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/resources/updates/introducing-veritas-800a-marine-30.html"
+      ],
+      "coverageGaps": [],
+      "description": "Article, press release, story or guide: title, long single-column body with inline images (page text only)",
+      "blocks": []
+    },
+    {
+      "name": "listing-page",
+      "urls": [
+        "https://www.chevronmarineproducts.com/en_mp/home/resources/articles.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/resources/interviews.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/resources/profiles.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/resources/updates.html"
+      ],
+      "coverageGaps": [],
+      "description": "Listing page: a list or grid of teaser cards (articles, interviews, profiles, updates), sometimes with a featured teaser",
+      "blocks": []
+    },
+    {
+      "name": "white-paper",
+      "urls": [
+        "https://www.chevronmarineproducts.com/en_mp/home/resources/chevron-marine-lubricants-white-papers/hdax-9700-white-paper.html"
+      ],
+      "coverageGaps": [],
+      "description": "White paper page: embedded document area and a download button",
+      "blocks": []
+    },
+    {
+      "name": "featured-ports-listing",
+      "urls": [
+        "https://www.chevronmarineproducts.com/en_mp/home/resources/featured-ports.html"
+      ],
+      "coverageGaps": [],
+      "description": "Featured ports listing: teaser cards and a ports map",
+      "blocks": []
+    },
+    {
+      "name": "resources-hub",
+      "urls": [
+        "https://www.chevronmarineproducts.com/en_mp/home/resources.html"
+      ],
+      "coverageGaps": [],
+      "description": "Resources hub: video, feature columns, card rows and download cards",
+      "blocks": []
+    },
+    {
+      "name": "brochure-library",
+      "urls": [
+        "https://www.chevronmarineproducts.com/en_mp/home/resources/product-brochures.html"
+      ],
+      "coverageGaps": [],
+      "description": "Brochure library: brochure cover cards and document cards",
+      "blocks": []
+    },
+    {
+      "name": "people-profile",
+      "urls": [
+        "https://www.chevronmarineproducts.com/en_mp/home/resources/profiles/afrodite-stamou.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/resources/profiles/bert-van-cleemput.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/resources/profiles/chang-sob-lee.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/resources/profiles/frank-fillingim.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/resources/profiles/ina-therese-karkac.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/resources/profiles/mei-tao.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/resources/profiles/sotiris-meklis.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/resources/profiles/steve-gormer.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/resources/profiles/teh-lean-aik.html"
+      ],
+      "coverageGaps": [],
+      "description": "People profile: portrait banner with name panel, Q&A body text",
+      "blocks": []
+    },
+    {
+      "name": "product-update",
+      "urls": [
+        "https://www.chevronmarineproducts.com/en_mp/home/resources/updates/cetus-elitesyn-mgx-compressor-oils-update-2026.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/resources/updates/introduction-of-taro-xp-series.html",
+        "https://www.chevronmarineproducts.com/en_mp/home/resources/updates/changes-to-grease-products.html"
+      ],
+      "coverageGaps": [],
+      "description": "Product update notice: text with one or more product tables",
+      "blocks": []
+    }
+  ]
+}

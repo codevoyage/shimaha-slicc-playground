@@ -1,0 +1,72 @@
+/* Support CTA (blue) variant – Mayo Clinic blue gradient call-to-action banner */
+main > .section > .support-cta-blue-wrapper {
+  max-width: 100% !important;
+  padding: 0 !important;
+}
+
+/* Remove section margin for full-bleed */
+main > .section:has(.support-cta-blue-wrapper) {
+  margin: 0;
+}
+
+.support-cta-blue {
+  --support-cta-blue-gradient: radial-gradient(160.91% 141.42% at 100% 100%, rgb(56 128 235 / 90%) 0%, rgb(11 92 171 / 95%) 47.98%, rgb(8 51 110 / 100%) 100%);
+  --support-cta-blue-text: #fff;
+  --support-cta-blue-padding: 56px;
+
+  background: var(--support-cta-blue-gradient);
+  background-color: #0b3a6e;
+  color: var(--support-cta-blue-text);
+  padding: var(--support-cta-blue-padding);
+  text-align: center;
+}
+
+.support-cta-blue h2,
+.support-cta-blue h3 {
+  margin-top: 0;
+  margin-bottom: 0.5em;
+  color: var(--support-cta-blue-text);
+  font-size: 28px;
+  line-height: 1.2;
+}
+
+.support-cta-blue p {
+  margin-top: 0;
+  margin-bottom: 1em;
+  color: var(--support-cta-blue-text);
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.support-cta-blue a.button:any-link {
+  background: #fff;
+  border: 1px solid #fff;
+  border-radius: 24px;
+  color: var(--link-color, #0b5cab);
+  padding: 12px 32px;
+  font-weight: 600;
+  text-transform: none;
+  text-decoration: none;
+  text-align: center;
+  display: inline-block;
+  white-space: nowrap;
+}
+
+.support-cta-blue a.button:any-link:hover {
+  background: rgb(255 255 255 / 85%);
+}
+
+.support-cta-blue .button-wrapper {
+  margin: 8px 0 0;
+}
+
+/* Divider between columns (added by JS) */
+.support-cta-blue .cta-divider {
+  display: none;
+}
+
+@media (width >= 900px) {
+  .support-cta-blue {
+    padding: 72px 56px;
+  }
+}

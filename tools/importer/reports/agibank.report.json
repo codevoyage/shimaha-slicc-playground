@@ -1,0 +1,17 @@
+{
+  "status": "success",
+  "url": "https://agibank.com.br/agibank",
+  "path": "agibank",
+  "timestamp": "2026-11-20T03:01:38.263Z",
+  "title": "Agibank: tecnologia que aproxima e transforma",
+  "template": "about",
+  "blocks": [
+    "video-poster",
+    "columns-media",
+    "columns-media",
+    "columns-media",
+    "cta-banner",
+    "cards-product"
+  ],
+  "importScript": "3c579bfd69f6"
+}

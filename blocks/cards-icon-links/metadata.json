@@ -1,0 +1,59 @@
+{
+  "variantName": "cards-icon-links",
+  "baseBlock": "cards",
+  "canonicalModel": "standalone",
+  "version": "1.0.0",
+  "created": "2026-11-11T15:45:00.000Z",
+  "sourceContext": {
+    "originUrl": "https://se.texacolubricants.com/",
+    "discoveredDuring": "site-scope-analysis"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "minimal",
+    "hasGrid": true,
+    "imagePattern": "icon",
+    "structure": "link + image",
+    "purpose": "icon tiles linking to tasks and downloads"
+  },
+  "contentPattern": {
+    "structure": "one row per tile: [icon image] [linked title heading, optional short text]; a row holding only --- (or a horizontal rule) is a divider between tiles",
+    "rows": "1..n",
+    "columns": 2,
+    "linkBehavior": "the first link in a tile makes the whole tile clickable"
+  },
+  "options": [
+    {
+      "class": "compact",
+      "label": "Compact"
+    },
+    {
+      "class": "document-thumbnail",
+      "label": "Document Thumbnail"
+    }
+  ],
+  "memberVariantIds": [
+    "v_15251b1953e9",
+    "v_2c0343d56ffc",
+    "v_7870c6c2d35a-2"
+  ],
+  "usage": {
+    "pagesUsing": [
+      "https://se.texacolubricants.com/",
+      "https://se.texacolubricants.com/sv_se/home/contact-us.html",
+      "https://se.texacolubricants.com/sv_se/home/products/*"
+    ],
+    "reuseCount": 238
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "task tiles with icon, heading and text (e.g. Hitta en distributor)",
+      "service tiles and PDS/SDS download pairs with icon and title only (compact)",
+      "document download tiles with a large page preview (document-thumbnail)"
+    ],
+    "notSuitableFor": [
+      "editorial cards with long text or photography",
+      "product listings"
+    ]
+  }
+}

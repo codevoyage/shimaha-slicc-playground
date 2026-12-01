@@ -1,0 +1,15 @@
+{
+  "type": "da",
+  "sites": {
+    "shimaha-slicc-playground": {
+      "previewOrg": "codevoyage",
+      "previewSite": "shimaha-slicc-playground",
+      "contentHostUrl": "https://content.da.live/codevoyage/shimaha-slicc-playground/",
+      "libraryUrl": "https://main--sta-boilerplate--aemdemos.aem.page/tools/sidekick/library.json",
+      "botProtected": true
+    }
+  },
+  "features": [
+    "site-planning"
+  ]
+}

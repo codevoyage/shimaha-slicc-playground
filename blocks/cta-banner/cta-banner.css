@@ -1,0 +1,327 @@
+/*
+ * cta-banner: brand-blue text panel overlapped by a diagonally clipped photo
+ * (source slice "media_left_cta"). Mobile: text on top, photo below cut by a
+ * 20px slope. Desktop: 1063px banner, 367px photo with a 40px diagonal edge.
+ */
+.cta-banner {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  margin: 0 4px;
+  color: var(--text-color);
+}
+
+.cta-banner .cta-banner-content {
+  order: -1;
+  box-sizing: border-box;
+  padding: 34px 22px 0;
+  background-color: var(--color-primary-200);
+  text-align: center;
+}
+
+.cta-banner .cta-banner-content h2 {
+  margin: 0;
+  color: var(--color-success-100);
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.cta-banner .cta-banner-content p {
+  margin: 24px 0 28px;
+  color: var(--background-color);
+  font-size: var(--body-font-size-m);
+  line-height: 1.2;
+}
+
+.cta-banner .cta-banner-content > :first-child {
+  margin-top: 0;
+}
+
+.cta-banner .cta-banner-content p.cta-banner-cta {
+  display: flex;
+  justify-content: center;
+  margin: 0 0 40px;
+  line-height: 0;
+}
+
+main .cta-banner a.button:any-link {
+  min-height: 40px;
+  padding: 10px 28px;
+  background-color: var(--background-color);
+  color: var(--color-primary-200);
+  font-size: var(--body-font-size-m);
+  font-weight: 500;
+  line-height: 24px;
+  max-height: 40px;
+}
+
+main .cta-banner a.button:hover,
+main .cta-banner a.button:focus-visible {
+  background-color: var(--color-success-100);
+  color: var(--color-primary-300);
+}
+
+.cta-banner .cta-banner-media {
+  position: relative;
+  z-index: 1;
+  min-height: 350px;
+  margin-top: -20px;
+  overflow: hidden;
+  clip-path: polygon(0 0, 100% 20px, 100% 100%, 0 100%);
+}
+
+.cta-banner .cta-banner-media img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+@media (width >= 900px) {
+  .cta-banner {
+    flex-direction: row;
+    max-width: 1063px;
+    min-height: 350px;
+    margin: 0 auto;
+
+    /* source mask: slanted right edge, softened bottom corners */
+    clip-path: polygon(36px 0, calc(100% - 146px) 0, 100% calc(100% - 34px), calc(100% - 22px) calc(100% - 17px), 20px 100%, 0 calc(100% - 20px));
+  }
+
+  .cta-banner .cta-banner-content {
+    flex: 1 1 auto;
+    order: 0;
+    min-width: 0;
+    padding: 80px 0 0 60px;
+    text-align: left;
+  }
+
+  .cta-banner .cta-banner-content > * {
+    max-width: 390px;
+  }
+
+  .cta-banner .cta-banner-content h2 {
+    font-size: 32px;
+  }
+
+  .cta-banner .cta-banner-content p.cta-banner-cta {
+    justify-content: flex-start;
+    margin-bottom: 16px;
+  }
+
+  .cta-banner .cta-banner-media {
+    flex: 0 0 367px;
+    min-height: 350px;
+    margin: 0 -40px 0 0;
+    clip-path: polygon(0 0, calc(100% - 40px) 0, 100% 100%, 0 100%);
+  }
+}
+
+/*
+ * text | photo (no cta-banner-media-first, source "Um banco agilizado como
+ * você"): brand-blue panel with a white heading, the CTA at the panel's
+ * bottom, the photo inset on the right behind a parallel slanted edge.
+ */
+.cta-banner:not(.cta-banner-media-first) .cta-banner-content {
+  background-color: var(--color-primary-100);
+}
+
+.cta-banner:not(.cta-banner-media-first) .cta-banner-content h2 {
+  color: var(--background-color);
+  font-size: clamp(1.625rem, 1.167rem + 2.04vw, 3rem);
+  line-height: 1.5;
+}
+
+.cta-banner:not(.cta-banner-media-first) .cta-banner-content h2 + p.cta-banner-cta {
+  margin-top: 24px;
+}
+
+@media (width >= 900px) {
+  .cta-banner:not(.cta-banner-media-first) {
+    max-width: none;
+    min-height: 328px;
+    clip-path: none;
+  }
+
+  .cta-banner:not(.cta-banner-media-first) .cta-banner-content {
+    display: flex;
+    flex-direction: column;
+    padding: 56px 0 30px 104px;
+    border-radius: 24px;
+    clip-path: polygon(0 0, 100% 0, calc(100% - 155px) 100%, 0 100%);
+  }
+
+  .cta-banner:not(.cta-banner-media-first) .cta-banner-content > * {
+    max-width: 460px;
+  }
+
+  .cta-banner:not(.cta-banner-media-first) .cta-banner-content p.cta-banner-cta {
+    justify-content: flex-end;
+    max-width: none;
+    margin: auto 190px 0 0;
+  }
+
+  .cta-banner:not(.cta-banner-media-first) .cta-banner-media {
+    flex: 0 0 490px;
+    min-height: 0;
+    margin: 37px 0 6px -85px;
+    border-radius: 24px;
+    clip-path: polygon(120px 0, 100% 0, 100% 100%, 0 100%);
+  }
+}
+
+/*
+ * text-over-photo (source about page "Mais de 6 milhões de clientes"): a
+ * rounded photo card, darkened from the left, with a white heading on it.
+ * Mobile: 453px, heading bottom-left. Desktop: 323px, heading centred left.
+ */
+.cta-banner.text-over-photo {
+  display: block;
+  min-height: 453px;
+  margin-bottom: 20px;
+  overflow: hidden;
+  border-radius: 16px;
+  color: var(--background-color);
+}
+
+.cta-banner.text-over-photo .cta-banner-media {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  min-height: 0;
+  margin: 0;
+  clip-path: none;
+}
+
+.cta-banner.text-over-photo .cta-banner-media::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: linear-gradient(to right, rgb(0 0 0 / 60%) 10%, transparent 100%);
+}
+
+.cta-banner.text-over-photo .cta-banner-content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  min-height: 453px;
+  padding: 0 0 48px 44px;
+  background: transparent;
+  text-align: left;
+}
+
+.cta-banner.text-over-photo .cta-banner-content > * {
+  max-width: 240px;
+}
+
+.cta-banner.text-over-photo .cta-banner-content h2 {
+  margin: 0;
+  color: var(--background-color);
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+@media (width >= 900px) {
+  .cta-banner.text-over-photo {
+    max-width: none;
+    min-height: 323px;
+    margin: 0 -20px 20px;
+    clip-path: none;
+  }
+
+  .cta-banner.text-over-photo .cta-banner-content {
+    justify-content: center;
+    min-height: 323px;
+    padding: 0 0 0 32px;
+  }
+
+  .cta-banner.text-over-photo .cta-banner-content > * {
+    max-width: 627px;
+  }
+
+  .cta-banner.text-over-photo .cta-banner-content h2 {
+    width: fit-content;
+    font-size: 48px;
+    line-height: 1.2;
+  }
+}
+
+/*
+ * green (source home "Temos tudo pra agilizar sua vida"): photo with rounded
+ * corners above a lime panel of centred dark-navy text. Desktop: 554px row,
+ * photo slanted on its right edge, panel (max 691px) slanted on its left.
+ */
+.cta-banner.green .cta-banner-content {
+  order: 0;
+  margin-top: 36px;
+  padding: 32px 40px;
+  border-radius: 16px;
+  background-color: var(--color-success-100);
+  color: var(--color-primary-300);
+  text-align: center;
+}
+
+.cta-banner.green .cta-banner-content h2 {
+  margin: 0 0 40px;
+  color: var(--color-primary-300);
+  font-size: clamp(2rem, 1.458rem + 2.41vw, 3.625rem);
+  line-height: 1.5;
+}
+
+.cta-banner.green .cta-banner-content h2:last-child {
+  margin-bottom: 0;
+}
+
+.cta-banner.green .cta-banner-content p {
+  margin: 0;
+  color: var(--color-primary-300);
+  font-size: clamp(1.625rem, 1.167rem + 2.04vw, 3rem);
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.cta-banner.green .cta-banner-media {
+  min-height: 320px;
+  margin-top: 0;
+  border-radius: 8px;
+  clip-path: none;
+}
+
+@media (width >= 900px) {
+  .cta-banner.green {
+    max-width: none;
+    min-height: 554px;
+    margin: 0 -20px;
+    clip-path: none;
+  }
+
+  .cta-banner.green .cta-banner-media {
+    flex: 1 1 0;
+    min-width: 300px;
+    min-height: 554px;
+    margin: 0 -32px 0 0;
+    border-radius: 16px;
+    clip-path: polygon(0 0, calc(100% - 58px) 0, 100% 100%, 0 100%);
+  }
+
+  .cta-banner.green .cta-banner-content {
+    display: flex;
+    flex: 0 1 691px;
+    flex-direction: column;
+    justify-content: center;
+    margin: 0;
+    padding: 80px;
+    text-align: center;
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 52px 100%);
+  }
+
+  .cta-banner.green .cta-banner-content > * {
+    max-width: none;
+  }
+}

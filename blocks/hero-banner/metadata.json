@@ -1,0 +1,43 @@
+{
+  "variantName": "hero-banner",
+  "baseBlock": "hero",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "colorScheme": "dark",
+    "density": "moderate",
+    "hasGrid": true,
+    "imagePattern": "noimg",
+    "structure": "heading + text + link + image",
+    "purpose": "Page-opening heading, subtitle and CTA beside an illustration"
+  },
+  "contentPattern": {
+    "structure": "one row: text cell (heading, subtitle, CTA) | image cell"
+  },
+  "options": [
+    {
+      "class": "background-photo",
+      "label": "Background Photo"
+    }
+  ],
+  "memberVariantIds": [
+    "v_1e87f1ba120c",
+    "v_b07ed6a84c3c",
+    "v_b09154aac47b"
+  ],
+  "usage": {
+    "pagesUsing": [
+      "https://agibank.com.br/beneficio-inss",
+      "https://agibank.com.br/cartoes",
+      "https://agibank.com.br/conta-corrente",
+      "https://agibank.com.br/emprestimo",
+      "https://agibank.com.br/emprestimo-fgts",
+      "https://agibank.com.br/emprestimo-pessoal",
+      "https://agibank.com.br/pix",
+      "https://agibank.com.br/seguros",
+      "https://agibank.com.br/sobre/premiacoes",
+      "https://agibank.com.br/imprensa"
+    ],
+    "reuseCount": 10
+  },
+  "reuseGuidance": "Top-of-page hero. `background-photo` makes the image cover the banner behind the text."
+}

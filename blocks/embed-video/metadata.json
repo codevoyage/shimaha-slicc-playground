@@ -1,0 +1,46 @@
+{
+  "variantName": "embed-video",
+  "baseBlock": "embed",
+  "canonicalModel": "standalone",
+  "version": "1.0.0",
+  "created": "2026-11-02T18:10:00.000Z",
+  "sourceContext": {
+    "originUrl": "https://www.suncorp.com.au/learn-about/my-car/safe-driving-tips.html",
+    "originPage": "4 safe driving tips even seasoned drivers forget (article)",
+    "blockPosition": "middle",
+    "sectionStyle": "article-sidebar"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "comfortable",
+    "purpose": "video-embed",
+    "imagePattern": "none",
+    "layout": "full width of the main article column, 16:9 responsive frame"
+  },
+  "contentPattern": {
+    "structure": "single cell: video URL link (YouTube/Vimeo), optional placeholder picture for click-to-play",
+    "rows": 1,
+    "linkCount": 1,
+    "imageCount": 0,
+    "videoCount": 1
+  },
+  "options": [],
+  "memberVariantIds": [],
+  "reuseGuidance": {
+    "suitableFor": [
+      "YouTube or Vimeo videos inside article content",
+      "video with optional poster image and click-to-play"
+    ],
+    "notSuitableFor": [
+      "full-bleed background videos (use hero-video)",
+      "social post embeds (Twitter/X, Instagram)"
+    ]
+  },
+  "usage": {
+    "pagesUsing": [
+      "/learn-about/my-car/safe-driving-tips"
+    ],
+    "reuseCount": 1,
+    "lastUsed": "2026-11-02T18:10:00.000Z"
+  }
+}

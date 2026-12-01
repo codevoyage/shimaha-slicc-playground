@@ -1,0 +1,14 @@
+{
+  "status": "success",
+  "url": "https://agibank.com.br/scr",
+  "path": "scr",
+  "timestamp": "2026-11-20T03:33:12.359Z",
+  "title": "SCR: Entenda o que é",
+  "template": "info-faq",
+  "blocks": [
+    "columns-media",
+    "callout",
+    "faq-accordion"
+  ],
+  "importScript": "7312a2a89085"
+}

@@ -22,8 +22,16 @@ function buildHeroBlock(main) {
   // eslint-disable-next-line no-bitwise
   if (h1 && picture && (h1.compareDocumentPosition(picture) & Node.DOCUMENT_POSITION_PRECEDING)) {
     // Check if h1 or picture is already inside a hero block
-    if (h1.closest('.hero') || picture.closest('.hero')) {
+    // Also covers hero variants such as hero-video, which carry no plain .hero class yet
+    const heroBlock = '.hero, [class^="hero-"]';
+    if (h1.closest(heroBlock) || picture.closest(heroBlock)) {
       return; // Don't create a duplicate hero block
+    }
+    // A section the author styled with Section Metadata (e.g. a product header with a small
+    // brand logo above the title) keeps its layout instead of becoming a hero
+    const h1Section = h1.closest('main > div');
+    if (h1Section?.contains(picture) && h1Section.querySelector(':scope > .section-metadata')) {
+      return;
     }
     const section = document.createElement('div');
     section.append(buildBlock('hero', { elems: [picture, h1] }));
@@ -131,7 +139,7 @@ export function decorateMain(main) {
  * @param {Element} doc The container element
  */
 async function loadEager(doc) {
-  document.documentElement.lang = 'en';
+  document.documentElement.lang = 'pt-BR';
   decorateTemplateAndTheme();
   const main = doc.querySelector('main');
   if (main) {

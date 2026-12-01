@@ -1,0 +1,16 @@
+{
+  "status": "success",
+  "url": "https://se.texacolubricants.com/sv_se/home/products/clarity-bio-elitesyn-aw.html",
+  "path": "sv-se/home/products/clarity-bio-elitesyn-aw",
+  "timestamp": "2026-11-11T18:58:22.027Z",
+  "title": "Clarity Bio Elitesyn AW | Texaco Lubricants (se)",
+  "template": "product-detail",
+  "blocks": [
+    "columns-subnav",
+    "cards-icon-links",
+    "cards-icon-links",
+    "carousel-equipment-types",
+    "accordion"
+  ],
+  "importScript": "74fc37b9a4b2"
+}

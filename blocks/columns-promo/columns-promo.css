@@ -1,0 +1,213 @@
+/* full-bleed block: the source section spans the viewport, content capped at 1400px */
+main .section > .columns-promo-wrapper {
+  max-width: 100% !important;
+  padding: 0;
+}
+
+.columns-promo {
+  /* the source sections sit flush; cancel the section margin, keep the block's own spacing */
+  display: flex;
+  flex-direction: column;
+  margin: calc(-1 * var(--section-spacing)) 0;
+  color: var(--text-color);
+}
+
+.columns-promo .columns-promo-row {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 96px;
+  width: 100%;
+  max-width: 1400px;
+  margin: 80px auto 64px;
+}
+
+.columns-promo .columns-promo-text {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 0 20px;
+  text-align: center;
+}
+
+.columns-promo .columns-promo-text + .columns-promo-text {
+  max-width: 370px;
+  margin: 0 auto;
+}
+
+.columns-promo .columns-promo-text > :first-child {
+  margin-top: 0;
+}
+
+.columns-promo .columns-promo-text > :last-child {
+  margin-bottom: 0;
+}
+
+.columns-promo h2 {
+  margin: 0;
+  color: var(--color-primary-100);
+  font-size: 42px;
+  font-weight: 700;
+  line-height: 63px;
+}
+
+.columns-promo .columns-promo-text + .columns-promo-text h2 {
+  line-height: 40px;
+}
+
+.columns-promo p {
+  margin: 0;
+  color: var(--color-primary-100);
+  font-size: 16px;
+  line-height: 16px;
+}
+
+.columns-promo :where(.columns-promo-text) > p {
+  margin-top: 16px;
+}
+
+.columns-promo :where(.columns-promo-text + .columns-promo-text) > p {
+  margin-top: 24px;
+}
+
+.columns-promo strong {
+  font-weight: 700;
+}
+
+.columns-promo .columns-promo-media {
+  line-height: 0;
+}
+
+.columns-promo .columns-promo-media img {
+  width: 100%;
+  height: auto;
+}
+
+/* app badges: QR code (desktop only) and store badges 16px lower */
+.columns-promo .columns-promo-badges {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 16px;
+  margin: 0;
+}
+
+.columns-promo .columns-promo-badges > p {
+  margin: 16px 0 0;
+  line-height: 0;
+}
+
+.columns-promo .columns-promo-badges img {
+  width: 115px;
+  height: auto;
+}
+
+.columns-promo .columns-promo-badges > .columns-promo-qr {
+  display: none;
+  margin-top: 0;
+}
+
+.columns-promo .columns-promo-badges .columns-promo-qr img {
+  width: 66px;
+  height: 66px;
+}
+
+/* buttons: 176px trapezoids side by side, a single one up to 249px */
+.columns-promo .columns-promo-actions {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin: 24px 0 0;
+}
+
+.columns-promo .columns-promo-actions > p {
+  flex: 0 1 176px;
+  min-width: 0;
+  margin: 0;
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.columns-promo .columns-promo-actions > p:only-child {
+  flex-basis: 249px;
+}
+
+main .columns-promo a.button:any-link {
+  width: 100%;
+  max-height: 40px;
+  padding-block: 16px;
+  text-align: inherit;
+}
+
+/* outlined secondary: white trapezoid with a blue edge traced around the clip shape */
+.columns-promo .columns-promo-actions > p:has(> a.button.secondary) {
+  filter: drop-shadow(1px 0 0 var(--color-primary-100)) drop-shadow(-1px 0 0 var(--color-primary-100))
+    drop-shadow(0 1px 0 var(--color-primary-100)) drop-shadow(0 -1px 0 var(--color-primary-100));
+}
+
+main .columns-promo a.button.secondary:any-link {
+  background-color: var(--background-color);
+  color: var(--color-primary-100);
+}
+
+main .columns-promo a.button.secondary:hover,
+main .columns-promo a.button.secondary:focus-visible {
+  background-color: var(--color-primary-100);
+  color: var(--background-color);
+}
+
+@media (width >= 900px) {
+  .columns-promo .columns-promo-row {
+    display: grid;
+    margin: 134px auto 60px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0;
+    padding: 0 96px;
+  }
+
+  .columns-promo .columns-promo-row > .columns-promo-media {
+    align-self: center;
+  }
+
+  .columns-promo .columns-promo-text {
+    max-width: 535px;
+    padding: 0;
+    text-align: left;
+    align-self: center;
+  }
+
+  .columns-promo .columns-promo-text + .columns-promo-text {
+    max-width: 660px;
+    margin: 0 auto;
+    align-self: start;
+  }
+
+  .columns-promo h2,
+  .columns-promo .columns-promo-text + .columns-promo-text h2 {
+    font-size: 80px;
+    line-height: 86px;
+  }
+
+  .columns-promo p {
+    font-size: 24px;
+    line-height: 24px;
+  }
+
+  .columns-promo :where(.columns-promo-text + .columns-promo-text) > p,
+  .columns-promo :where(.columns-promo-text) > p {
+    margin-top: 36px;
+  }
+
+  .columns-promo .columns-promo-actions {
+    justify-content: flex-start;
+    margin-top: 36px;
+  }
+
+  .columns-promo .columns-promo-badges {
+    justify-content: flex-start;
+    margin-top: 36px;
+  }
+
+  .columns-promo .columns-promo-badges > .columns-promo-qr {
+    display: block;
+  }
+}

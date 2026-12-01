@@ -1,0 +1,73 @@
+/* band colour and 48px/24px padding come from the lime-green section style */
+.cta-band {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  max-width: 1400px;
+  margin: 0 auto;
+  color: var(--color-primary-200);
+}
+
+.cta-band .cta-band-text {
+  text-align: left;
+}
+
+.cta-band .cta-band-text h2 {
+  margin: 0 0 24px;
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 36px;
+  color: var(--color-primary-200);
+}
+
+.cta-band .cta-band-text p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 20px;
+  color: var(--color-primary-200);
+}
+
+.cta-band .cta-band-text > :last-child {
+  margin-bottom: 0;
+}
+
+.cta-band .cta-band-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+.cta-band .cta-band-actions p {
+  margin: 0;
+}
+
+/* source: p-4 clamped by max-h-[2.5rem], so the button stays 40px tall */
+main .cta-band a.button:any-link {
+  max-height: 40px;
+  padding-top: 16px;
+  padding-bottom: 16px;
+  text-align: start;
+}
+
+@media (width >= 900px) {
+  .cta-band {
+    flex-direction: row;
+    gap: 160px;
+  }
+
+  .cta-band .cta-band-text h2 {
+    font-size: 48px;
+    line-height: 48px;
+  }
+
+  .cta-band .cta-band-text p {
+    font-size: 16px;
+  }
+
+  .cta-band .cta-band-actions {
+    flex-shrink: 0;
+  }
+}
